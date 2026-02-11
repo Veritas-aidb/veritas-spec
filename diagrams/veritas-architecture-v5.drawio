@@ -1,0 +1,1544 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.6 Chrome/140.0.7339.249 Electron/38.8.0 Safari/537.36" version="29.3.6">
+  <diagram name="Page-1" id="YgnG3NI89Sk1FNvluGL5">
+    <mxGraphModel dx="6116" dy="3884" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-96" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;dashed=1;strokeColor=#666666;strokeWidth=8;fontColor=#333333;" value="" vertex="1">
+          <mxGeometry height="3820" width="1440" x="2740" y="-1155" as="geometry" />
+        </mxCell>
+        <mxCell id="ncSLcqAT0crpOTKanCex-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;dashed=1;strokeColor=#666666;strokeWidth=8;fontColor=#333333;" value="" vertex="1">
+          <mxGeometry height="2200" width="2740" x="-1160" y="-429" as="geometry" />
+        </mxCell>
+        <mxCell id="ont-repo-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;dashed=1;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="280" width="200" x="-1100" y="-200" as="geometry" />
+        </mxCell>
+        <mxCell id="ont-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;" value="ONTOLOGY REPOSITORY" vertex="1">
+          <mxGeometry height="30" width="180" x="-1090" y="-190" as="geometry" />
+        </mxCell>
+        <mxCell id="ont-storage" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="Storage:&#xa;• Git (source of truth)&#xa;• Neo4j (runtime graph)&#xa;• PostgreSQL (flattened)&#xa;&#xa;Content:&#xa;• Wind energy domain&#xa;• SCADA ontology&#xa;• Quantia-specific" vertex="1">
+          <mxGeometry height="180" width="180" x="-1090" y="-150" as="geometry" />
+        </mxCell>
+        <mxCell id="ncSLcqAT0crpOTKanCex-2" edge="1" parent="1" source="rD-P-ZesTSa_RMuKaiLJ-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="-265" />
+              <mxPoint x="500" y="-265" />
+            </Array>
+            <mxPoint x="500" y="-214" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;" value="Data Source 1" vertex="1">
+          <mxGeometry height="40" width="160" x="120" y="-335" as="geometry" />
+        </mxCell>
+        <mxCell id="ncSLcqAT0crpOTKanCex-3" edge="1" parent="1" source="rD-P-ZesTSa_RMuKaiLJ-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="-265" />
+              <mxPoint x="500" y="-265" />
+            </Array>
+            <mxPoint x="500" y="-214" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;" value="Data Source 2" vertex="1">
+          <mxGeometry height="40" width="160" x="320" y="-335" as="geometry" />
+        </mxCell>
+        <mxCell id="ncSLcqAT0crpOTKanCex-4" edge="1" parent="1" source="rD-P-ZesTSa_RMuKaiLJ-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="-265" />
+              <mxPoint x="500" y="-265" />
+            </Array>
+            <mxPoint x="500" y="-214" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;" value="Data Source 3" vertex="1">
+          <mxGeometry height="40" width="160" x="520" y="-335" as="geometry" />
+        </mxCell>
+        <mxCell id="ncSLcqAT0crpOTKanCex-6" edge="1" parent="1" source="rD-P-ZesTSa_RMuKaiLJ-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="rD-P-ZesTSa_RMuKaiLJ-11" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="-265" />
+              <mxPoint x="500" y="-265" />
+            </Array>
+            <mxPoint x="800" y="-264" as="sourcePoint" />
+            <mxPoint x="500.04347826086996" y="-59" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;" value="Data Source 4" vertex="1">
+          <mxGeometry height="40" width="160" x="720" y="-335" as="geometry" />
+        </mxCell>
+        <mxCell id="cybersecurity-layer-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#82b366;strokeWidth=4;dashed=1;" value="" vertex="1">
+          <mxGeometry height="146" width="900" x="55" y="-230" as="geometry" />
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Data Lake&#xa;(Raw - Immutable)" vertex="1">
+          <mxGeometry height="35" width="760" x="120" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="3vamniZC5dJCTCl7PKOW-3" edge="1" parent="1" source="quality-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="ncSLcqAT0crpOTKanCex-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3vamniZC5dJCTCl7PKOW-5" edge="1" parent="1" source="quality-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;" target="rD-P-ZesTSa_RMuKaiLJ-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="quality-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;dashed=1;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="350" width="760" x="120" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="quality-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=13;" value="AGENTIC SLM POWERED DATA QUALITY &amp;amp; CURATION PIPELINE" vertex="1">
+          <mxGeometry height="25" width="740" x="130" y="39" as="geometry" />
+        </mxCell>
+        <mxCell id="quality-assess" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;b&gt;QUALITY ASSESSMENT&lt;/b&gt;&lt;br&gt;• Schema validation&lt;br&gt;• Completeness checks&lt;br&gt;• Anomaly detection&lt;br&gt;• Quality Score: 0-100&lt;br&gt;&lt;br&gt;🛠️ &lt;b&gt;Tools:&lt;/b&gt; Great Expectations&lt;br&gt;Phoenix (Arize) for LLM evals" vertex="1">
+          <mxGeometry height="145" width="220" x="140" y="101" as="geometry" />
+        </mxCell>
+        <mxCell id="3vamniZC5dJCTCl7PKOW-4" edge="1" parent="1" source="quality-curate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="quality-gate" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="quality-curate" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;b&gt;DATA CURATION&lt;br&gt;&lt;/b&gt;• Standardization&lt;br&gt;• Enrichment&lt;br&gt;• Transformation&lt;br&gt;• Lineage tracking&lt;br&gt;&lt;br&gt;Tool: dbt / Python" vertex="1">
+          <mxGeometry height="145" width="220" x="390" y="101" as="geometry" />
+        </mxCell>
+        <mxCell id="quality-trust" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=3;" value="&lt;b&gt;DUAL-UNCERTAINTY QUALITY SCORING&lt;/b&gt; 🔴 ENHANCED&lt;br&gt;• Parametric Uncertainty (Data Quality)&lt;br&gt;  └─ Multi-fidelity fusion&lt;br&gt;• Approximation Uncertainty (Model)&lt;br&gt;  └─ Bayesian confidence bounds&lt;br&gt;• Trust Score: μ ± σ&lt;br&gt;• Risk-aware routing&lt;br&gt;• 🆕 Hallucination Detection (Marín 2026)&lt;br&gt;• 🆕 Evidence Committee (BibAgent 2026)" vertex="1">
+          <mxGeometry height="188" width="220" x="640" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="quality-gate" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;" value="QUALITY GATE&lt;br&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;High → Route to DBs&lt;br&gt;Med → Manual Review&lt;br&gt;Low → Quarantine&lt;/span&gt;" vertex="1">
+          <mxGeometry height="75" width="200" x="400" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="recursive-processing-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#82b366;strokeWidth=4;" value="" vertex="1">
+          <mxGeometry height="140" width="760" x="120" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="recursive-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=13;fontColor=#82b366;" value="✅ RECURSIVE DOCUMENT PROCESSING LAYER (IMPLEMENTED)" vertex="1">
+          <mxGeometry height="25" width="740" x="130" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="recursive-content" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="• Document Length Detection&lt;br&gt;• 🆕 Recursive Decomposition (if exceeds context window)&lt;br&gt;  └─ Treat long document as environment&lt;br&gt;  └─ LLM queries portions programmatically&lt;br&gt;  └─ Progressive synthesis across chunks&lt;br&gt;• 🆕 State Maintenance (working memory)&lt;br&gt;• 🆕 Inference-Time Scaling (allocate compute by complexity)" vertex="1">
+          <mxGeometry height="102" width="720" x="140" y="418" as="geometry" />
+        </mxCell>
+        <mxCell id="metalearning-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#d6b656;strokeWidth=4;" value="" vertex="1">
+          <mxGeometry height="400" width="220" x="-120" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="metalearning-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;fontColor=#d6b656;" value="⚠️ META-LEARNING QUALITY ARCHITECTURE (PLANNED)" vertex="1">
+          <mxGeometry height="40" width="200" x="-110" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="metalearning-content" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;" value="• 🆕 Modular Memory Design&lt;br&gt;  └─ encode, store, retrieve, manage&lt;br&gt;• 🆕 Quality Pattern Repository&lt;br&gt;• 🆕 Architecture Evolution Engine&lt;br&gt;  └─ Level 1: Learn quality patterns&lt;br&gt;  └─ Level 2: Learn HOW to learn (Meta)&lt;br&gt;• 🆕 Cross-Domain Generalization&lt;br&gt;  └─ Transfer quality architectures&lt;br&gt;• 🆕 Performance Feedback Loop&lt;br&gt;  └─ Continuously refine approach&lt;br&gt;&lt;br&gt;&lt;b&gt;MEMORY (StackPlanner 2026):&lt;/b&gt;&lt;br&gt;• Task Stack: Update/Condense/Prune&lt;br&gt;• Experience: Cross-task patterns&lt;br&gt;• Enable 10x longer reasoning" vertex="1">
+          <mxGeometry height="340" width="200" x="-110" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="qa-arrow1" edge="1" parent="1" source="quality-assess" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="quality-curate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qa-arrow2" edge="1" parent="1" source="quality-curate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="quality-trust">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lake-to-quality" edge="1" parent="1" source="rD-P-ZesTSa_RMuKaiLJ-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="quality-box">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="500" y="20" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ncSLcqAT0crpOTKanCex-28" edge="1" parent="1" source="ncSLcqAT0crpOTKanCex-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="rD-P-ZesTSa_RMuKaiLJ-31" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ncSLcqAT0crpOTKanCex-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="SLM-Agent Powered Cataloging" vertex="1">
+          <mxGeometry height="40" width="160" x="-310" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="ont-to-slm" edge="1" parent="1" source="ont-repo-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;strokeColor=#9673a6;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="ncSLcqAT0crpOTKanCex-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ncSLcqAT0crpOTKanCex-13" edge="1" parent="1" source="rD-P-ZesTSa_RMuKaiLJ-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;" target="ncSLcqAT0crpOTKanCex-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Check Data Type&#xa;(Ontology-Validated)" vertex="1">
+          <mxGeometry height="50" width="160" x="420" y="547.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ont-to-check" edge="1" parent="1" source="ont-repo-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;strokeColor=#9673a6;strokeWidth=2;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="rD-P-ZesTSa_RMuKaiLJ-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-1000" y="573" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ncSLcqAT0crpOTKanCex-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Parsing" vertex="1">
+          <mxGeometry height="40" width="160" x="420" y="615" as="geometry" />
+        </mxCell>
+        <mxCell id="parsing-to-ocr" edge="1" parent="1" source="ncSLcqAT0crpOTKanCex-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;" target="ocr-pipeline-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ocr-to-kafka" edge="1" parent="1" source="ocr-pipeline-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=3;strokeColor=#d79b00;" target="kafka-event-bus">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kafka-to-polyglot" edge="1" parent="1" source="kafka-event-bus" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=6;strokeColor=#d79b00;dashed=1;" target="ncSLcqAT0crpOTKanCex-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="970" />
+              <mxPoint x="500" y="970" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ocr-to-tabular" edge="1" parent="1" source="ocr-pipeline-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=3;strokeColor=#6c8ebf;dashed=1;entryX=0.002;entryY=0.467;entryDx=0;entryDy=0;entryPerimeter=0;" target="tabular-review-box">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1120" y="755" />
+              <mxPoint x="1120" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tabular-to-kafka" edge="1" parent="1" source="tabular-review-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=4;strokeColor=#6c8ebf;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="kafka-event-bus">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1620" y="410" />
+              <mxPoint x="1620" y="975" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ocr-routing-label" parent="1" style="text;html=1;strokeColor=none;fillColor=#ffffff;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=9;fontStyle=2;" value="Contracts, Legal,&#xa;Financial Reports" vertex="1">
+          <mxGeometry height="30" width="110" x="884" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="tabular-kafka-label" parent="1" style="text;html=1;strokeColor=none;fillColor=#ffffff;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=9;fontStyle=2;" value="Human-validated&#xa;results" vertex="1">
+          <mxGeometry height="30" width="100" x="1630" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="ocr-pipeline-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=4;" value="13-STEP OCR PIPELINE&lt;br&gt;&lt;br&gt;Document Processing:&lt;br&gt;Type Detection → Layout Analysis&lt;br&gt;Multi-Engine OCR → Table/Image Processing&lt;br&gt;Relationship Extraction → Dual Format Output&lt;br&gt;(Markdown + HTML + Metadata)&lt;br&gt;&lt;br&gt;&lt;b&gt;Tools:&lt;/b&gt; Docling (IBM), Dolphin (ByteDance)&lt;br&gt;dots.ocr, open-parse, PaddleOCR, Firecrawl" vertex="1">
+          <mxGeometry height="150" width="420" x="290" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="ncSLcqAT0crpOTKanCex-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;fontColor=#ffffff;strokeColor=#001DBC;strokeWidth=6;dashed=1;" value="" vertex="1">
+          <mxGeometry height="120" width="2070" x="-550" y="1330" as="geometry" />
+        </mxCell>
+        <mxCell id="_L5F8bjLzzIZ1F7R3AnB-9" edge="1" parent="1" source="rD-P-ZesTSa_RMuKaiLJ-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="rD-P-ZesTSa_RMuKaiLJ-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Criteria" vertex="1">
+          <mxGeometry height="40" width="160" x="-529" y="1236" as="geometry" />
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="SQL (PostgreSQL)&#xa;Entry Point Metadata" vertex="1">
+          <mxGeometry height="50" width="160" x="-529" y="1356" as="geometry" />
+        </mxCell>
+        <mxCell id="polyglot-optimization-note" parent="1" style="text;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;align=left;verticalAlign=top;whiteSpace=wrap;rounded=1;fontSize=8;" value="🆕 &lt;b&gt;INTER-DB OPTIMIZATION&lt;/b&gt;&lt;br&gt;Columnar serialization&lt;br&gt;10x transfer speedup&lt;br&gt;Lit: Raasveldt 2017" vertex="1">
+          <mxGeometry height="60" width="140" x="-600" y="1399" as="geometry" />
+        </mxCell>
+        <mxCell id="_L5F8bjLzzIZ1F7R3AnB-10" edge="1" parent="1" source="rD-P-ZesTSa_RMuKaiLJ-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="rD-P-ZesTSa_RMuKaiLJ-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Criteria" vertex="1">
+          <mxGeometry height="40" width="160" x="-348" y="1236" as="geometry" />
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="NoSQL (OpenSearch)" vertex="1">
+          <mxGeometry height="40" width="160" x="-348" y="1361" as="geometry" />
+        </mxCell>
+        <mxCell id="_L5F8bjLzzIZ1F7R3AnB-11" edge="1" parent="1" source="_L5F8bjLzzIZ1F7R3AnB-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="_L5F8bjLzzIZ1F7R3AnB-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_L5F8bjLzzIZ1F7R3AnB-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Criteria" vertex="1">
+          <mxGeometry height="40" width="160" x="620" y="1239.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_L5F8bjLzzIZ1F7R3AnB-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Hierarchical" vertex="1">
+          <mxGeometry height="40" width="160" x="620" y="1363.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_L5F8bjLzzIZ1F7R3AnB-12" edge="1" parent="1" source="_L5F8bjLzzIZ1F7R3AnB-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="_L5F8bjLzzIZ1F7R3AnB-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_L5F8bjLzzIZ1F7R3AnB-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Criteria" vertex="1">
+          <mxGeometry height="40" width="160" x="795" y="1238.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_L5F8bjLzzIZ1F7R3AnB-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="In-Memory (Redis)" vertex="1">
+          <mxGeometry height="40" width="160" x="795" y="1363.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_L5F8bjLzzIZ1F7R3AnB-13" edge="1" parent="1" source="_L5F8bjLzzIZ1F7R3AnB-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="_L5F8bjLzzIZ1F7R3AnB-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_L5F8bjLzzIZ1F7R3AnB-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Criteria" vertex="1">
+          <mxGeometry height="40" width="160" x="965" y="1239.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_L5F8bjLzzIZ1F7R3AnB-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Spatial (PostGIS)" vertex="1">
+          <mxGeometry height="40" width="160" x="965" y="1363.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_L5F8bjLzzIZ1F7R3AnB-14" edge="1" parent="1" source="rD-P-ZesTSa_RMuKaiLJ-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="rD-P-ZesTSa_RMuKaiLJ-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Criteria" vertex="1">
+          <mxGeometry height="40" width="160" x="1145" y="1238.5" as="geometry" />
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Time Series&#xa;(TimescaleDB)" vertex="1">
+          <mxGeometry height="50" width="160" x="1145" y="1363.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_L5F8bjLzzIZ1F7R3AnB-16" edge="1" parent="1" source="rD-P-ZesTSa_RMuKaiLJ-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="rD-P-ZesTSa_RMuKaiLJ-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qdrant-criteria" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Criteria" vertex="1">
+          <mxGeometry height="40" width="160" x="320" y="1238" as="geometry" />
+        </mxCell>
+        <mxCell id="qdrant-db" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Vector DB (Qdrant)&#xa;Semantic Search&#xa;+ Embeddings" vertex="1">
+          <mxGeometry height="65" width="160" x="320" y="1348.5" as="geometry" />
+        </mxCell>
+        <mxCell id="qdrant-arrow" edge="1" parent="1" source="qdrant-criteria" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="qdrant-db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Criteria" vertex="1">
+          <mxGeometry height="40" width="160" x="150" y="1238" as="geometry" />
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="GraphDB (Neo4j)&#xa;Entities + Relationships&#xa;+ Provenance" vertex="1">
+          <mxGeometry height="65" width="160" x="150" y="1348.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ont-to-neo" edge="1" parent="1" source="ont-repo-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;strokeColor=#9673a6;strokeWidth=2;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="rD-P-ZesTSa_RMuKaiLJ-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-1000" y="1170" />
+              <mxPoint x="-10" y="1170" />
+              <mxPoint x="-10" y="1381" />
+            </Array>
+            <mxPoint x="-1000" y="80" as="sourcePoint" />
+            <mxPoint x="1060" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_L5F8bjLzzIZ1F7R3AnB-17" edge="1" parent="1" source="rD-P-ZesTSa_RMuKaiLJ-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="rD-P-ZesTSa_RMuKaiLJ-28">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1239" y="665" as="sourcePoint" />
+            <mxPoint x="1239" y="823" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Criteria" vertex="1">
+          <mxGeometry height="40" width="160" x="1329" y="1237" as="geometry" />
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Blockchain&#xa;(Hyperledger Fabric)&#xa;&#xa;Consensus: PBFT" vertex="1">
+          <mxGeometry height="70" width="160" x="1329" y="1351" as="geometry" />
+        </mxCell>
+        <mxCell id="blockchain-consensus-note" parent="1" style="text;html=1;strokeColor=#82b366;fillColor=#d5e8d4;align=left;verticalAlign=top;whiteSpace=wrap;rounded=1;fontSize=9;" value="&lt;b&gt;Byzantine Fault Tolerant&lt;/b&gt;&lt;br&gt;Multi-stakeholder trust&lt;br&gt;Literature: Nandanwar 2025" vertex="1">
+          <mxGeometry height="60" width="160" x="1400" y="1420" as="geometry" />
+        </mxCell>
+        <mxCell id="prov-to-sql" edge="1" parent="1" source="provenance-box" style="dashed=1;strokeColor=#666666;exitX=0.25;exitY=0;exitDx=0;exitDy=0;" target="rD-P-ZesTSa_RMuKaiLJ-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="516.2492080253433" y="2055" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="prov-to-nosql" edge="1" parent="1" source="provenance-box" style="dashed=1;strokeColor=#666666;exitX=0.334;exitY=0.034;exitDx=0;exitDy=0;exitPerimeter=0;" target="rD-P-ZesTSa_RMuKaiLJ-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="525.3760504201682" y="2055" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="prov-to-ts" edge="1" parent="1" source="provenance-box" style="dashed=1;strokeColor=#666666;exitX=0.64;exitY=0.002;exitDx=0;exitDy=0;exitPerimeter=0;" target="rD-P-ZesTSa_RMuKaiLJ-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="579.6071805702213" y="2055" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="prov-to-graph" edge="1" parent="1" source="provenance-box" style="dashed=1;strokeColor=#666666;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="rD-P-ZesTSa_RMuKaiLJ-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="589.9233634912189" y="2055" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="prov-to-bc" edge="1" parent="1" source="provenance-box" style="dashed=1;strokeColor=#666666;exitX=0.869;exitY=-0.025;exitDx=0;exitDy=0;exitPerimeter=0;" target="rD-P-ZesTSa_RMuKaiLJ-28">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="599.1425554382258" y="2055" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="prov-to-qdrant" edge="1" parent="1" source="provenance-box" style="dashed=1;strokeColor=#666666;exitX=0.42;exitY=0.006;exitDx=0;exitDy=0;exitPerimeter=0;" target="qdrant-db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sql-to-prov-bidir" edge="1" parent="1" source="provenance-box" style="dashed=1;strokeColor=#9673a6;strokeWidth=2;" target="rD-P-ZesTSa_RMuKaiLJ-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="opensearch-to-prov-bidir" edge="1" parent="1" source="provenance-box" style="dashed=1;strokeColor=#9673a6;strokeWidth=2;" target="rD-P-ZesTSa_RMuKaiLJ-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qdrant-to-prov-bidir" edge="1" parent="1" source="provenance-box" style="dashed=1;strokeColor=#9673a6;strokeWidth=2;" target="qdrant-db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="neo4j-to-prov-bidir" edge="1" parent="1" source="provenance-box" style="dashed=1;strokeColor=#9673a6;strokeWidth=2;" target="rD-P-ZesTSa_RMuKaiLJ-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="timescale-to-prov-bidir" edge="1" parent="1" source="provenance-box" style="dashed=1;strokeColor=#9673a6;strokeWidth=2;" target="rD-P-ZesTSa_RMuKaiLJ-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bc-to-prov-bidir" edge="1" parent="1" source="provenance-box" style="dashed=1;strokeColor=#9673a6;strokeWidth=2;" target="rD-P-ZesTSa_RMuKaiLJ-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="prov-to-kafka" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=6;strokeColor=#9673a6;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="1920" as="sourcePoint" />
+            <mxPoint x="540" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sql-to-prov" edge="1" parent="1" source="rD-P-ZesTSa_RMuKaiLJ-3" style="endArrow=classic;html=1;curved=1;entryX=0.111;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="provenance-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="opensearch-to-prov" edge="1" parent="1" source="rD-P-ZesTSa_RMuKaiLJ-5" style="endArrow=classic;html=1;curved=1;entryX=0.243;entryY=-0.013;entryDx=0;entryDy=0;entryPerimeter=0;" target="provenance-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qdrant-to-prov" edge="1" parent="1" source="qdrant-db" style="endArrow=classic;html=1;curved=1;entryX=0.375;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="provenance-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ts-to-prov" edge="1" parent="1" source="rD-P-ZesTSa_RMuKaiLJ-7" style="endArrow=classic;html=1;curved=1;entryX=0.708;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="provenance-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="neo-to-prov" edge="1" parent="1" source="rD-P-ZesTSa_RMuKaiLJ-10" style="endArrow=classic;html=1;curved=1;strokeWidth=2;strokeColor=#82b366;entryX=0.305;entryY=0.018;entryDx=0;entryDy=0;entryPerimeter=0;" target="provenance-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bc-to-prov" edge="1" parent="1" source="rD-P-ZesTSa_RMuKaiLJ-28" style="endArrow=classic;html=1;curved=1;entryX=0.827;entryY=-0.007;entryDx=0;entryDy=0;entryPerimeter=0;" target="provenance-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qdrant-to-graphrag" edge="1" parent="1" source="qdrant-db" style="endArrow=classic;html=1;curved=1;strokeWidth=3;strokeColor=#82b366;" target="graphrag-box">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="1770" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="graphrag-to-multi" edge="1" parent="1" source="graphrag-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;" target="rD-P-ZesTSa_RMuKaiLJ-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#d6b656;fillColor=#fff2cc;align=center;verticalAlign=middle;rounded=0;" value="Trust Equation" vertex="1">
+          <mxGeometry height="30" width="80" x="1329" y="1202" as="geometry" />
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#d6b656;fillColor=#fff2cc;align=center;verticalAlign=middle;rounded=0;" value="Performance score" vertex="1">
+          <mxGeometry height="30" width="160" x="1329" y="1167" as="geometry" />
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#d6b656;fillColor=#fff2cc;align=center;verticalAlign=middle;rounded=0;" value="UQ" vertex="1">
+          <mxGeometry height="30" width="70" x="1419" y="1202" as="geometry" />
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#9673a6;fontStyle=1;" value="Criteria based on Domain Ontology &amp;amp; Taxonomy" vertex="1">
+          <mxGeometry height="30" width="330" x="-900" y="1249.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_L5F8bjLzzIZ1F7R3AnB-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="Metadata info with UUID linkage goes to entry point SQL DB" vertex="1">
+          <mxGeometry height="50" width="250" x="-630" y="-155" as="geometry" />
+        </mxCell>
+        <mxCell id="_L5F8bjLzzIZ1F7R3AnB-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="Entry point updated on changes via provenance tracker" vertex="1">
+          <mxGeometry height="50" width="250" x="-630" y="-95" as="geometry" />
+        </mxCell>
+        <mxCell id="_L5F8bjLzzIZ1F7R3AnB-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="Entry point data logged to blockchain for immutability" vertex="1">
+          <mxGeometry height="50" width="250" x="-630" y="-35" as="geometry" />
+        </mxCell>
+        <mxCell id="diagram-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=45;" value="PROJECT VERITAS -&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;AGENTIC POLYGLOT PERSISTENCE ARCHITECTURE v5.0&lt;/span&gt;" vertex="1">
+          <mxGeometry height="130" width="2760" x="-1190" y="-570" as="geometry" />
+        </mxCell>
+        <mxCell id="3vamniZC5dJCTCl7PKOW-7" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="200" width="920" x="40" y="2126" as="geometry" />
+        </mxCell>
+        <mxCell id="graphrag-box" parent="3vamniZC5dJCTCl7PKOW-7" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=4;" value="" vertex="1">
+          <mxGeometry height="200" width="920" as="geometry" />
+        </mxCell>
+        <mxCell id="graphrag-title" parent="3vamniZC5dJCTCl7PKOW-7" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;" value="GRAPHRAG RETRIEVAL ORCHESTRATOR" vertex="1">
+          <mxGeometry height="30" width="884.6153846153845" x="17.69230769230769" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="graphrag-content" parent="3vamniZC5dJCTCl7PKOW-7" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="Combines:&#xa;• Vector DB (Qdrant) - Semantic search&#xa;• Knowledge Graph (Neo4j) - Relationships&#xa;• PostgreSQL - Metadata&#xa;• TimescaleDB - Time-series context&#xa;&#xa;Context Fusion Engine:&#xa;Semantic + Structural = Grounded Reasoning&#xa;&#xa;🛠️ Tools: LightRAG (HKUDS), MS GraphRAG, FalkorDB" vertex="1">
+          <mxGeometry height="145" width="849.2307692307692" x="35.38461538461538" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="3vamniZC5dJCTCl7PKOW-8" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="160" width="920" x="40" y="1920" as="geometry" />
+        </mxCell>
+        <mxCell id="provenance-box" parent="3vamniZC5dJCTCl7PKOW-8" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=5;" value="" vertex="1">
+          <mxGeometry height="160" width="920.0000000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="provenance-title" parent="3vamniZC5dJCTCl7PKOW-8" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=15;fontColor=#9673a6;" value="🔗 PROVENANCE, LINEAGE &amp;amp; LINKAGE TRACKER (PostgreSQL)" vertex="1">
+          <mxGeometry height="30" width="894.4444444444445" x="12.777777777777779" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="provenance-content" parent="3vamniZC5dJCTCl7PKOW-8" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="Core Table: entity_locations&lt;div&gt;• Global UUID system for all entities&lt;/div&gt;&lt;div&gt;• Cross-database reference tracking (PostgreSQL ↔ Neo4j ↔ Qdrant ↔ OpenSearch ↔ TimescaleDB ↔ Blockchain)&lt;/div&gt;&lt;div&gt;• Bidirectional linkage management\n• Data lineage tracking (source → transformations → destinations)&lt;/div&gt;&lt;div&gt;• Change event publication to Kafka for system-wide consistency&lt;/div&gt;&lt;div&gt;• Enables cross-DB queries and GraphRAG orchestration&lt;/div&gt;" vertex="1">
+          <mxGeometry height="105" width="881.6666666666666" x="19.16666666666667" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="3vamniZC5dJCTCl7PKOW-11" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="160" width="1760" x="240.94" y="2964" as="geometry" />
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-40" parent="3vamniZC5dJCTCl7PKOW-11" style="rounded=1;whiteSpace=wrap;html=1;" value="Multi Agent Interface&#xa;(GraphRAG Context)" vertex="1">
+          <mxGeometry height="130" width="3000" x="-1240" as="geometry" />
+        </mxCell>
+        <mxCell id="memori-to-postgres" edge="1" parent="1" source="memori-layer-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=3;strokeColor=#9673a6;dashed=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="rD-P-ZesTSa_RMuKaiLJ-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-449" y="1518" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="memori-postgres-label" parent="1" style="text;html=1;strokeColor=none;fillColor=#ffffff;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=9;fontStyle=2;fontColor=#9673a6;" value="Uses existing&#xa;PostgreSQL" vertex="1">
+          <mxGeometry height="30" width="90" x="-640" y="1900" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=24;" value="13-STEP HIERARCHICAL MULTI-MODAL DOCUMENT PROCESSING PIPELINE" vertex="1">
+          <mxGeometry height="40" width="1300" x="2810" y="-1115" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-4" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=2;" value="From Raw Document to Polyglot-Ready Structured Data" vertex="1">
+          <mxGeometry height="20" width="1300" x="2810" y="-1070" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="120" width="1200" x="2860" y="-1015" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-6" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;" value="STEP 0: Document Arrival &amp; Landing" vertex="1">
+          <mxGeometry height="25" width="1160" x="2880" y="-1005" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-7" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="• File lands in MinIO/S3 raw zone&#xa;• Event trigger: S3 notification → Prefect/Airflow workflow&#xa;• Basic validation: file size, type, corruption check&#xa;• Generate unique doc_id, timestamp, hash (MD5/SHA256)&#xa;Input: Raw file (PDF, DOCX, IFC, CAD, Draw.io, etc.)  |  Output: Staged file + initial metadata" vertex="1">
+          <mxGeometry height="70" width="1160" x="2880" y="-975" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-8" edge="1" parent="1" source="Aoyik-QHf3oLetiOYhDP-5" style="endArrow=classic;html=1;strokeWidth=3;strokeColor=#d79b00;" target="Aoyik-QHf3oLetiOYhDP-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="140" width="1200" x="2860" y="-855" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-10" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;" value="STEP 1: Document Type Detection &amp; Classification" vertex="1">
+          <mxGeometry height="25" width="1160" x="2880" y="-845" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-11" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="• Layout-based analysis (visual patterns, page structure)&#xa;• SLM-based content classification (BERT, LayoutLM)&#xa;• 50+ document types: Invoice, Contract, BIM/IFC, Financial Report, Wind Farm Report, Technical Drawing, etc.&#xa;• Metadata enrichment: doc_type, subtype, confidence_score&#xa;• Route to specialized processor OR continue with core pipeline&#xa;Tools: LayoutParser, LayoutLMv3, BERT classifiers, Custom ontology matching" vertex="1">
+          <mxGeometry height="90" width="1160" x="2880" y="-815" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;dashed=1;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="250" width="1200" x="2860" y="-650" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-13" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=13;" value="STEP 2: PROCESSOR REGISTRY &amp;amp; SPECIALIZED PROCESSORS" vertex="1">
+          <mxGeometry height="25" width="1160" x="2880" y="-635" as="geometry" />
+        </mxCell>
+        <mxCell id="processor-registry-desc" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=2;" value="Registry manages processor discovery, selection, and routing. Uses priority-based matching with ontology validation. Supports custom plugins and fallback to generic processors." vertex="1">
+          <mxGeometry height="15" width="1160" x="2880" y="-610" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" value="Invoice Processor&#xa;Template matching&#xa;Field extraction" vertex="1">
+          <mxGeometry height="70" width="140" x="2880" y="-585" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" value="Contract Processor&#xa;Clause extraction&#xa;NER for entities" vertex="1">
+          <mxGeometry height="70" width="140" x="3040" y="-585" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" value="BIM/IFC Processor&#xa;IfcOpenShell&#xa;Geometry extract" vertex="1">
+          <mxGeometry height="70" width="140" x="3200" y="-585" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" value="Financial Processor&#xa;Table validation&#xa;Formula parsing" vertex="1">
+          <mxGeometry height="70" width="140" x="3360" y="-585" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" value="Report Processor&#xa;Section detection&#xa;TOC parsing" vertex="1">
+          <mxGeometry height="70" width="140" x="3520" y="-585" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" value="CAD Processor&#xa;ezdxf / pypdf&#xa;Layer extraction" vertex="1">
+          <mxGeometry height="70" width="140" x="3680" y="-585" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;fontStyle=1;" value="Custom Processors&#xa;QuantiaWindReport&#xa;[Extensible Plugin]" vertex="1">
+          <mxGeometry height="70" width="180" x="3840" y="-585" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-21" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=2;" value="All specialized processors merge back to core pipeline at Step 2&amp;nbsp;&lt;div&gt;↓&amp;nbsp;&lt;/div&gt;&lt;div&gt;• Extensible via plugin system&amp;nbsp;&lt;/div&gt;&lt;div&gt;• Ontology-driven routing&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="1160" x="2880" y="-513" as="geometry" />
+        </mxCell>
+        <mxCell id="ont-to-processor-registry" edge="1" parent="1" source="ont-repo-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;strokeColor=#9673a6;strokeWidth=5;" target="Aoyik-QHf3oLetiOYhDP-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-1000" y="-345" />
+              <mxPoint x="2360" y="-345" />
+              <mxPoint x="2360" y="-530" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-22" edge="1" parent="1" source="Aoyik-QHf3oLetiOYhDP-9" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;dashed=1;" target="Aoyik-QHf3oLetiOYhDP-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="120" width="1200" x="2860" y="-360" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-24" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;" value="STEP 3: PDF/Document Ingestion &amp;amp; Page Splitting" vertex="1">
+          <mxGeometry height="25" width="1160" x="2880" y="-350" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-25" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="• Convert non-PDF formats (DOCX, PPTX, etc.) to PDF&#xa;• Split document into individual pages&#xa;• Detect if pages are searchable (embedded text) or scanned (images only)&#xa;• Generate high-res images (300 DPI) for OCR processing&#xa;Tools: pdf2image, PyMuPDF (fitz), poppler, LibreOffice (headless conversion)" vertex="1">
+          <mxGeometry height="70" width="1160" x="2880" y="-320" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-26" edge="1" parent="1" source="Aoyik-QHf3oLetiOYhDP-12" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;dashed=1;" target="Aoyik-QHf3oLetiOYhDP-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-27" edge="1" parent="1" source="Aoyik-QHf3oLetiOYhDP-23" style="endArrow=classic;html=1;strokeWidth=3;strokeColor=#d79b00;" target="Aoyik-QHf3oLetiOYhDP-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="130" width="1200" x="2860" y="-200" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-29" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;" value="STEP 4: Layout Analysis &amp;amp; Region Detection" vertex="1">
+          <mxGeometry height="25" width="1160" x="2880" y="-190" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-30" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="• Detect regions with bounding boxes (bbox): Text blocks, Tables, Images, Headers/Footers, Figures, Captions&#xa;• Determine reading order using XY-Cut algorithm (handles multi-column layouts)&#xa;• Extract region hierarchy (parent-child relationships)&#xa;• Label each region: region_type, bbox_coords, confidence_score, reading_order_index&#xa;Tools: LayoutParser, Detectron2 (Faster R-CNN, Mask R-CNN), YOLOv8, DocLayNet models" vertex="1">
+          <mxGeometry height="80" width="1160" x="2880" y="-160" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-31" edge="1" parent="1" source="Aoyik-QHf3oLetiOYhDP-28" style="endArrow=classic;html=1;strokeWidth=3;strokeColor=#d79b00;" target="Aoyik-QHf3oLetiOYhDP-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="160" width="1200" x="2860" y="-30" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-33" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;" value="STEP 5: Multi-Engine OCR Extraction" vertex="1">
+          <mxGeometry height="25" width="1160" x="2880" y="-20" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-34" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="• Run multiple OCR engines in parallel for each text region:&#xa;  - PaddleOCR: Best for tables, mixed languages, and complex layouts&#xa;  - EasyOCR: 100+ languages, GPU-accelerated&#xa;  - Tesseract: Excellent for clean printed English text&#xa;• Confidence-based voting: Select best result or merge outputs&#xa;• Pre-processing: Deskewing, noise reduction, binarization&#xa;• Extract: text_content, bbox, confidence_score, language&#xa;Tools: PaddleOCR, EasyOCR, Tesseract, AWS Textract (optional), Google Cloud Vision (optional)" vertex="1">
+          <mxGeometry height="110" width="1160" x="2880" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-35" edge="1" parent="1" source="Aoyik-QHf3oLetiOYhDP-32" style="endArrow=classic;html=1;strokeWidth=3;strokeColor=#d79b00;" target="Aoyik-QHf3oLetiOYhDP-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="160" width="1200" x="2860" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-37" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;" value="STEP 6: Specialized Table Processing" vertex="1">
+          <mxGeometry height="25" width="1160" x="2880" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-38" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="• Crop table region from page image&#xa;• Detect table structure: rows, columns, cells, merged cells, headers&#xa;• Run cell-level OCR with spatial awareness&#xa;• Export to multiple formats: JSON (structured), Markdown, CSV, HTML (with styling)&#xa;• Generate natural language description via Vision LLM (GPT-4V, Claude-3): &#39;This table shows...&#39;&#xa;• Validation: Check for empty cells, numeric consistency, header alignment&#xa;Tools: Table Transformer (Microsoft), PaddleOCR table mode, Camelot, Tabula, GPT-4V" vertex="1">
+          <mxGeometry height="110" width="480" x="2880" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-39" edge="1" parent="1" source="Aoyik-QHf3oLetiOYhDP-36" style="endArrow=classic;html=1;strokeWidth=3;strokeColor=#d79b00;" target="Aoyik-QHf3oLetiOYhDP-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="170" width="1200" x="2860" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-41" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;" value="STEP 7: Image Classification &amp;amp; Processing" vertex="1">
+          <mxGeometry height="25" width="1160" x="2880" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-42" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="• CLIP-based classification: Chart, Diagram, Photo, Technical Drawing, Logo, etc.&#xa;• Chart data extraction: Use Deplot to convert charts to structured data (CSV)&#xa;• Diagram node/edge detection: Detect flowchart elements, relationships&#xa;• Caption generation: Vision LLM generates descriptive alt-text&#xa;• Generate vision embeddings for semantic search (CLIP embeddings → Qdrant)&#xa;• Store image metadata: image_type, bbox, caption, data_extract, embedding_id&#xa;Tools: CLIP (OpenAI), GPT-4V, Claude-3, Deplot, Florence-2, Grounding DINO" vertex="1">
+          <mxGeometry height="120" width="1160" x="2880" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-43" edge="1" parent="1" source="Aoyik-QHf3oLetiOYhDP-40" style="endArrow=classic;html=1;strokeWidth=3;strokeColor=#d79b00;" target="Aoyik-QHf3oLetiOYhDP-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="130" width="1200" x="2860" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-45" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;" value="STEP 8: Cross-Page Element Detection" vertex="1">
+          <mxGeometry height="25" width="1160" x="2880" y="583" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-46" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="• Detect multi-page tables (table continues across pages)&#xa;• Merge continued paragraphs (text split at page boundaries)&#xa;• Identify section boundaries (chapters, major headings)&#xa;• Link image series (Figure 1a, 1b, 1c on different pages)&#xa;• Remove repetitive headers/footers across pages&#xa;Output: page_links, cross_references, element_continuations" vertex="1">
+          <mxGeometry height="90" width="1160" x="2880" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-47" edge="1" parent="1" source="Aoyik-QHf3oLetiOYhDP-44" style="endArrow=classic;html=1;strokeWidth=3;strokeColor=#d79b00;" target="Aoyik-QHf3oLetiOYhDP-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="140" width="1200" x="2860" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-49" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;" value="STEP 9: Relationship Extraction" vertex="1">
+          <mxGeometry height="25" width="1160" x="2880" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-50" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="• Link text to referenced elements: &#39;See Table 3&#39; → table_id&#xa;• Caption linking: Associate captions with their figures/tables&#xa;• Extract cross-references: Section numbers, page numbers, citations&#xa;• Proximity-based relationships: Elements near each other are likely related&#xa;• Entity connections: Extract named entities (NER) and link related entities&#xa;• Build relationship graph: (text_id) -[REFERENCES]-&gt; (table_id)&#xa;Tools: SpaCy NER, Rule-based regex, LLM-based extraction (GPT-4, Claude)" vertex="1">
+          <mxGeometry height="106" width="1160" x="2880" y="782" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-51" edge="1" parent="1" source="Aoyik-QHf3oLetiOYhDP-48" style="endArrow=classic;html=1;strokeWidth=3;strokeColor=#d79b00;" target="Aoyik-QHf3oLetiOYhDP-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-52" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=4;" value="" vertex="1">
+          <mxGeometry height="420" width="1200" x="2860" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-53" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=16;" value="STEP 10: DUAL-FORMAT RECONSTRUCTION + METADATA GENERATION" vertex="1">
+          <mxGeometry height="30" width="1160" x="2880" y="945" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-54" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;align=left;" value="" vertex="1">
+          <mxGeometry height="150" width="360" x="2880" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-55" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;" value="MARKDOWN (Primary Format)" vertex="1">
+          <mxGeometry height="20" width="350" x="2885" y="995" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-56" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="• Clean semantic structure&#xa;• # Headings, ## Subheadings&#xa;• Lists, blockquotes, code blocks&#xa;• Image placeholders: ![alt](img_id)&#xa;• Simple tables in Markdown syntax&#xa;• Optimized for: LLM context, RAG retrieval&#xa;• Use case: Semantic search, Q&amp;A" vertex="1">
+          <mxGeometry height="115" width="350" x="2885" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-57" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;align=left;" value="" vertex="1">
+          <mxGeometry height="150" width="360" x="3260" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-58" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;" value="HTML (Secondary Format)" vertex="1">
+          <mxGeometry height="20" width="350" x="3265" y="995" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-59" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="• Precise layout preservation&#xa;• Rich metadata attributes&#xa;• data-bbox, data-confidence, data-region&#xa;• Complex tables with CSS styling&#xa;• Embedded SVG for diagrams&#xa;• Optimized for: XPath queries, archival&#xa;• Use case: Compliance, audit trails" vertex="1">
+          <mxGeometry height="115" width="350" x="3265" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-60" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;align=left;" value="" vertex="1">
+          <mxGeometry height="150" width="380" x="3640" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-61" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;" value="METADATA (JSON)" vertex="1">
+          <mxGeometry height="20" width="370" x="3645" y="995" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-62" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="• doc_id, doc_type, subtype&#xa;• page_count, element_counts&#xa;• file_hash (MD5/SHA256)&#xa;• processing_timestamps&#xa;• quality_metrics, confidence_scores&#xa;• lineage: source, transformations&#xa;• storage_manifest: DB locations" vertex="1">
+          <mxGeometry height="115" width="370" x="3645" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-63" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;fontStyle=2;" value="Document-Type-Aware: Invoices/Forms get HTML primary, Reports/Contracts get Markdown primary" vertex="1">
+          <mxGeometry height="15" width="1160" x="2880" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-64" edge="1" parent="1" source="Aoyik-QHf3oLetiOYhDP-52" style="endArrow=classic;html=1;strokeWidth=3;strokeColor=#d79b00;" target="Aoyik-QHf3oLetiOYhDP-65">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-65" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=4;" value="" vertex="1">
+          <mxGeometry height="280" width="1200" x="2860" y="1394" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-66" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=16;" value="STEP 11: FORMAT-AWARE POLYGLOT STORAGE ROUTING" vertex="1">
+          <mxGeometry height="30" width="1160" x="2880" y="1409" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-67" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;align=left;" value="" vertex="1">
+          <mxGeometry height="130" width="270" x="2880" y="1454" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-68" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=11;" value="MARKDOWN PATH" vertex="1">
+          <mxGeometry height="20" width="260" x="2885" y="1459" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-69" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="→ OpenSearch (full-text search)&#xa;→ Qdrant (text embeddings)&#xa;→ LLM Context (RAG retrieval)&#xa;→ Neo4j (document graph)&#xa;Use: Semantic search, Q&amp;A" vertex="1">
+          <mxGeometry height="95" width="260" x="2885" y="1484" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-70" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;align=left;" value="" vertex="1">
+          <mxGeometry height="130" width="270" x="3170" y="1454" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-71" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=11;" value="HTML PATH" vertex="1">
+          <mxGeometry height="20" width="260" x="3175" y="1459" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-72" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="→ PostgreSQL (XPath queries)&#xa;→ MinIO/S3 (HTML archival)&#xa;→ Neo4j (DOM graph)&#xa;→ Compliance storage&#xa;Use: Exact layout queries, audit" vertex="1">
+          <mxGeometry height="95" width="260" x="3175" y="1484" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-73" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;align=left;" value="" vertex="1">
+          <mxGeometry height="130" width="270" x="3460" y="1454" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-74" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=11;" value="SHARED PATHS" vertex="1">
+          <mxGeometry height="20" width="260" x="3465" y="1459" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-75" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="→ PostgreSQL (metadata)&#xa;→ MinIO/S3 (images, PDFs)&#xa;→ Qdrant (image embeddings)&#xa;→ Neo4j (relationships)&#xa;→ Blockchain (provenance)" vertex="1">
+          <mxGeometry height="95" width="260" x="3465" y="1484" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-76" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;align=left;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="130" width="270" x="3750" y="1454" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-77" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=11;" value="ROUTING LOGIC" vertex="1">
+          <mxGeometry height="20" width="260" x="3755" y="1459" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-78" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="• Invoice/Form → HTML primary&#xa;• Contract/Legal → Markdown&#xa;• BIM/IFC → PostGIS + Neo4j&#xa;• Reports → OpenSearch + Qdrant&#xa;• Financial → TimescaleDB" vertex="1">
+          <mxGeometry height="95" width="260" x="3755" y="1484" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-79" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;fontStyle=2;" value="All data gets UUID linkage via Provenance Tracker (PostgreSQL) for cross-DB queries and bidirectional relationships" vertex="1">
+          <mxGeometry height="25" width="1160" x="2880" y="1599" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-80" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;fontStyle=2;" value="GraphRAG Orchestrator uses Markdown chunks for LLM context + Neo4j relationships for grounded reasoning" vertex="1">
+          <mxGeometry height="25" width="1160" x="2880" y="1629" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-81" edge="1" parent="1" source="Aoyik-QHf3oLetiOYhDP-65" style="endArrow=classic;html=1;strokeWidth=3;strokeColor=#d79b00;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="semantic-chunking-new-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-98" parent="1" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;rotation=-90;strokeWidth=6;" value="" vertex="1">
+          <mxGeometry height="2079.37" width="20" x="490.94" y="35.81999999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="f7J0nyYdVQ-NEqNsJpuY-1" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="130" width="2080" x="-540" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="kafka-event-bus" parent="f7J0nyYdVQ-NEqNsJpuY-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff4e6;strokeColor=#d79b00;strokeWidth=6;" value="" vertex="1">
+          <mxGeometry height="130" width="2080" as="geometry" />
+        </mxCell>
+        <mxCell id="kafka-title" parent="f7J0nyYdVQ-NEqNsJpuY-1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=16;fontColor=#d79b00;" value="KAFKA EVENT BUS - Event-Driven Polyglot Orchestration" vertex="1">
+          <mxGeometry height="30" width="2056.8888888888887" x="11.555555555555554" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="kafka-content" parent="f7J0nyYdVQ-NEqNsJpuY-1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="Event Topics: data.ingested | data.quality.validated | routing.decision | db.write.request | db.write.confirmed | provenance.updated&lt;div&gt;Producers: Quality Pipeline, OCR Pipeline, Routing Logic&lt;/div&gt;&lt;div&gt;Consumers: All polyglot databases subscribe to relevant topics and write atomically&lt;/div&gt;&lt;div&gt;Provenance Tracker: Coordinates UUID linkage via provenance.updated topic&lt;/div&gt;&lt;div&gt;Ensures: Consistency, ordering, reliable delivery, and cross-database synchronization&lt;/div&gt;" vertex="1">
+          <mxGeometry height="75" width="2056.8888888888887" x="11.555555555555554" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="pW45lNIzrl3VGyFMCXQ3-2" edge="1" parent="1" source="I0QysqkPPuoRHZ9LBdN2-5" style="endArrow=none;dashed=1;html=1;dashPattern=8 4 1 4;strokeWidth=8;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#001DBC;fillColor=#0050ef;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Aoyik-QHf3oLetiOYhDP-96" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1610" y="790" as="sourcePoint" />
+            <mxPoint x="2700" y="770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="I0QysqkPPuoRHZ9LBdN2-2" parent="1" style="text;html=1;strokeColor=#2D7600;fillColor=#60a917;align=left;verticalAlign=top;rounded=0;fontSize=11;whiteSpace=wrap;container=0;fontColor=#ffffff;" value="&lt;div style=&quot;line-height: 19px; white-space: pre;&quot;&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-weight: bold;&quot;&gt;&lt;font style=&quot;color: rgb(0, 0, 0);&quot; face=&quot;Helvetica&quot;&gt;Note:&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;font-weight: bold;&quot;&gt;&lt;font style=&quot;color: rgb(0, 0, 0);&quot; face=&quot;Helvetica&quot;&gt;Use Markdown for: &lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;LLM/RAG consumption (embeddings, context windows), &lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Semantic search (Qdrant), &lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Full-text search (OpenSearch), &lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Human-readable inspection,&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt; Version control and diffs&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;font-weight: bold;&quot;&gt;&lt;font face=&quot;Helvetica&quot; style=&quot;color: rgb(0, 0, 0);&quot;&gt;Use HTML for:&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt; Precise field extraction (XPath/CSS queries), &lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Complex table structures (colspan, rowspan), &lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Visual rendering in web UI, &lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Audit trails requiring layout preservation,&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt; Structured queries on specific elements&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;font-weight: bold;&quot;&gt;&lt;font face=&quot;Helvetica&quot; style=&quot;color: rgb(0, 0, 0);&quot;&gt;Use Both for: &lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Invoices, forms, balance sheets (precision critical), &lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Legal documents (audit + semantic search),&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt; Annual reports (mixed content types)&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112" width="1160" x="2880" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="I0QysqkPPuoRHZ9LBdN2-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#CC0000;" value="Medallion Architecture" vertex="1">
+          <mxGeometry height="30" width="100" x="600" y="288.5" as="geometry" />
+        </mxCell>
+        <mxCell id="observability-group" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="751.4271428571426" width="1480" x="-1550" y="1870" as="geometry" />
+        </mxCell>
+        <mxCell id="observability-box" parent="observability-group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#006BA6;strokeWidth=5;" value="" vertex="1">
+          <mxGeometry height="750" width="1480" as="geometry" />
+        </mxCell>
+        <mxCell id="observability-title" parent="observability-group" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=15;fontColor=#006BA6;" value="🔍 OBSERVABILITY &amp; MONITORING INFRASTRUCTURE" vertex="1">
+          <mxGeometry height="76.71428571428571" width="1440" x="20" y="0.0014285714285691142" as="geometry" />
+        </mxCell>
+        <mxCell id="uY3Vc8rlG62AQTGztlak-1" edge="1" parent="observability-group" source="otel-collector-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="tempo-box" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uY3Vc8rlG62AQTGztlak-2" edge="1" parent="observability-group" source="otel-collector-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="loki-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uY3Vc8rlG62AQTGztlak-3" edge="1" parent="observability-group" source="otel-collector-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="grafana-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uY3Vc8rlG62AQTGztlak-4" edge="1" parent="observability-group" source="otel-collector-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="alertmanager-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uY3Vc8rlG62AQTGztlak-5" edge="1" parent="observability-group" source="otel-collector-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="prometheus-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="otel-collector-box" parent="observability-group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#ff0000;strokeWidth=3;" value="&lt;b&gt;OTEL COLLECTOR + AGENTIC TRACES&lt;/b&gt; 🔴 ENHANCED&lt;br&gt;Central ingestion&lt;br&gt;• Receives metrics&lt;br&gt;• Receives logs&lt;br&gt;• Receives traces&lt;br&gt;• 🆕 Agent Decision Traces&lt;br&gt;  └─ Quality assessment reasoning&lt;br&gt;  └─ Tool selection justifications&lt;br&gt;  └─ Confidence evolution&lt;br&gt;From all VMs + Agentic SLM" vertex="1">
+          <mxGeometry height="180" width="480" x="490" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="prometheus-box" parent="observability-group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#006BA6;strokeWidth=2;" value="&lt;b&gt;PROMETHEUS&lt;/b&gt;&lt;br&gt;Metrics Storage&lt;br&gt;&lt;br&gt;• Time-series DB&lt;br&gt;• PromQL queries&lt;br&gt;• Alerting rules&lt;br&gt;• 15d retention" vertex="1">
+          <mxGeometry height="160" width="180" x="210" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="grafana-box" parent="observability-group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#006BA6;strokeWidth=2;" value="&lt;b&gt;GRAFANA&lt;/b&gt;&lt;br&gt;Visualization&lt;br&gt;&lt;br&gt;• Dashboards&lt;br&gt;• Multi-source queries&lt;br&gt;• Trust score charts&lt;br&gt;• Tier flow graphs" vertex="1">
+          <mxGeometry height="170" width="180" x="870" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="alertmanager-box" parent="observability-group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#006BA6;strokeWidth=2;" value="&lt;b&gt;ALERTMANAGER&lt;/b&gt;&lt;br&gt;Alert Routing&lt;br&gt;&lt;br&gt;• Alert grouping&lt;br&gt;• Deduplication&lt;br&gt;• Slack/PagerDuty&lt;br&gt;• Escalation rules" vertex="1">
+          <mxGeometry height="175" width="180" x="1090" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="loki-box" parent="observability-group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#006BA6;strokeWidth=2;" value="&lt;b&gt;LOKI&lt;/b&gt;&lt;br&gt;Log Aggregation&lt;br&gt;&lt;br&gt;• Log streams&lt;br&gt;• LogQL queries&lt;br&gt;• Label indexing&lt;br&gt;• 30d retention" vertex="1">
+          <mxGeometry height="170" width="180" x="430" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="tempo-box" parent="observability-group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#82b366;strokeWidth=3;" value="&lt;b&gt;TEMPO -&lt;/b&gt;&amp;nbsp;CONFIGURED&lt;br&gt;Trace Storage&lt;br&gt;&lt;br&gt;• Distributed traces&lt;br&gt;• Request flows&lt;br&gt;• Span correlation&lt;br&gt;• 🆕 Agent decision traces&lt;br&gt;• 🆕 Trace comparison tools&lt;br&gt;• 7d retention" vertex="1">
+          <mxGeometry height="190" width="180" x="640" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="obs-note" parent="observability-group" style="text;html=1;strokeColor=#006BA6;fillColor=#ffffff;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=10;fontStyle=2;" value="&lt;b style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Integration:&lt;/b&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt; All VMs (Postgres, OpenSearch, Neo4j, Qdrant, Kafka, Fabric, MinIO, App, AI) push metrics/logs/traces to OTEL Collector&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Key Metrics:&lt;/b&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt; Trust scores (Q/PT/V/L/C/P), tier promotions (Bronze→Silver→Gold→Platinum), quality gate decisions, DB latencies, blockchain anchor times&lt;/span&gt;&lt;br&gt;&lt;b&gt;Dashboards:&lt;/b&gt; System health, data pipeline flow, error rates, resource usage, cost tracking" vertex="1">
+          <mxGeometry height="160" width="560" x="450" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="obs-to-all-subsystems" edge="1" parent="1" source="observability-title" style="endArrow=none;dashed=1;html=1;dashPattern=8 4 1 4;strokeWidth=4;rounded=0;strokeColor=#006BA6;fillColor=#0050ef;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ncSLcqAT0crpOTKanCex-10" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="-820" y="1390" />
+            </Array>
+            <mxPoint x="130" y="2400" as="sourcePoint" />
+            <mxPoint x="130" y="1450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uY3Vc8rlG62AQTGztlak-6" edge="1" parent="1" source="observability-box" style="endArrow=none;dashed=1;html=1;dashPattern=8 4 1 4;strokeWidth=4;rounded=0;strokeColor=#006BA6;fillColor=#0050ef;exitX=1;exitY=0.344;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitPerimeter=0;" target="provenance-box" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points" />
+            <mxPoint x="-810" y="1880" as="sourcePoint" />
+            <mxPoint x="-540" y="1400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uY3Vc8rlG62AQTGztlak-7" edge="1" parent="1" source="observability-box" style="endArrow=none;dashed=1;html=1;dashPattern=8 4 1 4;strokeWidth=4;rounded=0;strokeColor=#006BA6;fillColor=#0050ef;exitX=1;exitY=0.584;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitPerimeter=0;" target="graphrag-box" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points" />
+            <mxPoint x="-70" y="2090" as="sourcePoint" />
+            <mxPoint x="50" y="2010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uY3Vc8rlG62AQTGztlak-8" edge="1" parent="1" source="observability-box" style="endArrow=none;dashed=1;html=1;dashPattern=8 4 1 4;strokeWidth=4;rounded=0;strokeColor=#006BA6;fillColor=#0050ef;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.465;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="rD-P-ZesTSa_RMuKaiLJ-40" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint y="2680" />
+            </Array>
+            <mxPoint x="-70" y="2236" as="sourcePoint" />
+            <mxPoint x="50" y="2230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Cache for short term memory" vertex="1">
+          <mxGeometry height="40" width="160" x="1275.94" y="3154" as="geometry" />
+        </mxCell>
+        <mxCell id="58BF4Qk2zzTlBSpL6p1z-5" edge="1" parent="1" source="observability-title" style="endArrow=none;dashed=1;html=1;dashPattern=8 4 1 4;strokeWidth=4;rounded=0;strokeColor=#006BA6;fillColor=#0050ef;exitX=0.453;exitY=0.024;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitPerimeter=0;" target="kafka-event-bus" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="-880" y="975" />
+            </Array>
+            <mxPoint x="-810" y="1880" as="sourcePoint" />
+            <mxPoint x="-540" y="1400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="medallion-layers-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;dashed=1;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="520" width="380" x="2130" y="1870" as="geometry" />
+        </mxCell>
+        <mxCell id="medallion-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;fontColor=#d79b00;" value="MEDALLION ARCHITECTURE LAYERS" vertex="1">
+          <mxGeometry height="30" width="360" x="2140" y="1880" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow-quality-to-silver" edge="1" parent="1" source="quality-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;strokeColor=#d79b00;dashed=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="silver-layer">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1900" y="195" />
+              <mxPoint x="1900" y="2060" />
+            </Array>
+            <mxPoint x="1590" y="-20" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow-polyglot-to-gold" edge="1" parent="1" source="ncSLcqAT0crpOTKanCex-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;strokeColor=#82b366;dashed=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="gold-layer">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1950" y="1390" />
+              <mxPoint x="1950" y="2190" />
+            </Array>
+            <mxPoint x="1600" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2q2-HafVF5iOtUxQIgAb-1" edge="1" parent="1" source="ocr-pipeline-box" style="endArrow=none;dashed=1;html=1;dashPattern=8 4 1 4;strokeWidth=8;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#001DBC;fillColor=#0050ef;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="I0QysqkPPuoRHZ9LBdN2-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="710" y="755" as="sourcePoint" />
+            <mxPoint x="2690" y="747" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="I0QysqkPPuoRHZ9LBdN2-5" parent="1" style="shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#4495D1;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.veeam.magnifying_glass;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="170" width="149.17" x="870.0000000000001" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="2q2-HafVF5iOtUxQIgAb-2" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="330" width="320" x="-2000" y="-200" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-box" parent="2q2-HafVF5iOtUxQIgAb-2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="330" width="320" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-title" parent="2q2-HafVF5iOtUxQIgAb-2" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;" value="DIAGRAM LEGEND" vertex="1">
+          <mxGeometry height="35.35714285714286" width="300" x="10" y="11.785714285714286" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-content" parent="2q2-HafVF5iOtUxQIgAb-2" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;Solid Border = Storage System&lt;br&gt;Dashed Border = Process/Validation&lt;br&gt;&lt;br&gt;Colors:&lt;br&gt;• Pink = Data Sources&lt;br&gt;• Blue = Metadata/Cataloging&lt;br&gt;• Yellow = Quality/Validation&lt;br&gt;• Orange = Event Bus (Kafka)&lt;br&gt;• Purple = Knowledge/Ontology/Provenance&lt;br&gt;• Green = Retrieval/GraphRAG&lt;br&gt;• Cyan = Observability/Monitoring&lt;br&gt;• Gray = Infrastructure&lt;br&gt;&lt;br&gt;Arrows:&lt;br&gt;→ Solid = Data flow&lt;br&gt;⇢ Dashed = Metadata/Event/Reference&lt;br&gt;⟷ Thick = Primary path&lt;/font&gt;" vertex="1">
+          <mxGeometry height="276.9642857142857" width="300" x="10" y="53.035714285714285" as="geometry" />
+        </mxCell>
+        <mxCell id="2q2-HafVF5iOtUxQIgAb-3" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="80" width="330" x="2150" y="1920" as="geometry" />
+        </mxCell>
+        <mxCell id="bronze-layer" parent="2q2-HafVF5iOtUxQIgAb-3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="80" width="330" as="geometry" />
+        </mxCell>
+        <mxCell id="bronze-desc" parent="2q2-HafVF5iOtUxQIgAb-3" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="&lt;div&gt;&lt;span style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;🟤 BRONZE (Raw)&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;• Data Lake (MinIO/S3)&lt;br&gt;• Raw, immutable data&lt;br&gt;• As-is from sources&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="323" x="5" as="geometry" />
+        </mxCell>
+        <mxCell id="2q2-HafVF5iOtUxQIgAb-4" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="100" width="330" x="2150" y="2010" as="geometry" />
+        </mxCell>
+        <mxCell id="silver-layer" parent="2q2-HafVF5iOtUxQIgAb-4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="100" width="330" as="geometry" />
+        </mxCell>
+        <mxCell id="silver-desc" parent="2q2-HafVF5iOtUxQIgAb-4" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="&lt;div&gt;&lt;span style=&quot;font-size: 12px; text-align: center;&quot;&gt;🥈 SILVER (Curated)&lt;/span&gt;&lt;/div&gt;• Quality Pipeline Output&lt;br&gt;• Validated, cleaned data&lt;br&gt;• Standardized formats&lt;br&gt;• Quality scores attached&lt;br&gt;• Ready for polyglot routing" vertex="1">
+          <mxGeometry height="90" width="310" x="5" as="geometry" />
+        </mxCell>
+        <mxCell id="2q2-HafVF5iOtUxQIgAb-5" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="140" width="330" x="2150" y="2120" as="geometry" />
+        </mxCell>
+        <mxCell id="2q2-HafVF5iOtUxQIgAb-7" connectable="0" parent="2q2-HafVF5iOtUxQIgAb-5" style="group" value="" vertex="1">
+          <mxGeometry height="140" width="330" as="geometry" />
+        </mxCell>
+        <mxCell id="2q2-HafVF5iOtUxQIgAb-8" connectable="0" parent="2q2-HafVF5iOtUxQIgAb-7" style="group" value="" vertex="1">
+          <mxGeometry height="140" width="330" as="geometry" />
+        </mxCell>
+        <mxCell id="gold-layer" parent="2q2-HafVF5iOtUxQIgAb-8" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="140" width="330" as="geometry" />
+        </mxCell>
+        <mxCell id="gold-desc" parent="2q2-HafVF5iOtUxQIgAb-8" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="&lt;div&gt;&lt;span style=&quot;font-size: 12px; text-align: center;&quot;&gt;🥇 GOLD (Analytics)&lt;/span&gt;&lt;/div&gt;• Pre-computed products:&lt;br&gt;  - Wind turbine health scores&lt;br&gt;  - Maintenance predictions&lt;br&gt;  - Energy performance metrics&lt;br&gt;  - Trust-verified audit trails&lt;br&gt;  - Document knowledge base&lt;br&gt;• Optimized for consumption" vertex="1">
+          <mxGeometry height="110" width="310" x="5" as="geometry" />
+        </mxCell>
+        <mxCell id="2q2-HafVF5iOtUxQIgAb-6" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="102.5" width="330" x="2150" y="2267.5" as="geometry" />
+        </mxCell>
+        <mxCell id="2q2-HafVF5iOtUxQIgAb-9" connectable="0" parent="2q2-HafVF5iOtUxQIgAb-6" style="group" value="" vertex="1">
+          <mxGeometry height="101.5" width="330" as="geometry" />
+        </mxCell>
+        <mxCell id="platinum-layer" parent="2q2-HafVF5iOtUxQIgAb-9" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="100" width="330" y="1.5" as="geometry" />
+        </mxCell>
+        <mxCell id="platinum-desc" parent="2q2-HafVF5iOtUxQIgAb-9" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="&lt;div&gt;&lt;span style=&quot;font-size: 12px; text-align: center;&quot;&gt;💎 PLATINUM (Trusted)&lt;/span&gt;&lt;/div&gt;• Blockchain-anchored data&lt;br&gt;• High-trust score products&lt;br&gt;• Immutable audit trail&lt;br&gt;• Regulatory compliance ready&lt;br&gt;• Multi-source verified" vertex="1">
+          <mxGeometry height="75" width="310" x="5" as="geometry" />
+        </mxCell>
+        <mxCell id="2q2-HafVF5iOtUxQIgAb-10" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="820" width="400" x="180.94" y="3144" as="geometry" />
+        </mxCell>
+        <mxCell id="ml-ai-layer-box" parent="2q2-HafVF5iOtUxQIgAb-10" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=1;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="759.2592592592594" width="400" x="-21.052631578947366" y="10.123456790123457" as="geometry" />
+        </mxCell>
+        <mxCell id="ml-ai-title" parent="2q2-HafVF5iOtUxQIgAb-10" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;fontColor=#6c8ebf;" value="🤖 ML/AI INFRASTRUCTURE" vertex="1">
+          <mxGeometry height="51.25" width="378.94736842105266" x="-10.526315789473683" y="27.20679012345679" as="geometry" />
+        </mxCell>
+        <mxCell id="chihW9jPaiBSN9GIZ2n2-5" connectable="0" parent="2q2-HafVF5iOtUxQIgAb-10" style="group" value="" vertex="1">
+          <mxGeometry height="187.91666666666669" width="357.89473684210526" x="10.526315789473683" y="80.98765432098766" as="geometry" />
+        </mxCell>
+        <mxCell id="chihW9jPaiBSN9GIZ2n2-4" parent="chihW9jPaiBSN9GIZ2n2-5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="187.91666666666669" width="347.3684210526316" as="geometry" />
+        </mxCell>
+        <mxCell id="chihW9jPaiBSN9GIZ2n2-1" connectable="0" parent="chihW9jPaiBSN9GIZ2n2-5" style="group" value="" vertex="1">
+          <mxGeometry height="80.98765432098766" width="347.3684210526316" x="10.526315789473683" y="53.461975308641925" as="geometry" />
+        </mxCell>
+        <mxCell id="feature-store-title" parent="chihW9jPaiBSN9GIZ2n2-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;" value="FEATURE STORE&lt;div&gt;&lt;span style=&quot;font-size: 10px; font-weight: 400;&quot;&gt;• Computed features from:&lt;/span&gt;&lt;br style=&quot;font-size: 10px; font-weight: 400;&quot;&gt;&lt;span style=&quot;font-size: 10px; font-weight: 400;&quot;&gt;TimescaleDB, Neo4j, Qdrant&lt;/span&gt;&lt;br style=&quot;font-size: 10px; font-weight: 400;&quot;&gt;&lt;span style=&quot;font-size: 10px; font-weight: 400;&quot;&gt;• Feature versioning&lt;/span&gt;&lt;br style=&quot;font-size: 10px; font-weight: 400;&quot;&gt;&lt;span style=&quot;font-size: 10px; font-weight: 400;&quot;&gt;• Reproducible ML training&lt;/span&gt;&lt;br style=&quot;font-size: 10px; font-weight: 400;&quot;&gt;&lt;span style=&quot;font-size: 10px; font-weight: 400;&quot;&gt;• Tools: Feast, Hopsworks&lt;/span&gt;&lt;br style=&quot;font-size: 10px; font-weight: 400;&quot;&gt;&lt;span style=&quot;font-size: 10px; font-weight: 400;&quot;&gt;• Integration: Quality → Features → Models&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="10.450019912385503" width="336.84210526315786" x="5.263157894736842" y="2.612504978096376" as="geometry" />
+        </mxCell>
+        <mxCell id="chihW9jPaiBSN9GIZ2n2-6" connectable="0" parent="2q2-HafVF5iOtUxQIgAb-10" style="group" value="" vertex="1">
+          <mxGeometry height="187.91666666666669" width="347.3684210526316" x="10.526315789473683" y="283.4567901234568" as="geometry" />
+        </mxCell>
+        <mxCell id="model-registry-box" parent="chihW9jPaiBSN9GIZ2n2-6" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="187.91666666666669" width="347.3684210526316" as="geometry" />
+        </mxCell>
+        <mxCell id="model-registry-desc" parent="chihW9jPaiBSN9GIZ2n2-6" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="• Track SLM versions:&#xa;  Mistral 7B, Llama 3.2/3.1&#xa;• Model performance metrics&#xa;• Enable model rollback&#xa;• Tools: MLflow, custom&#xa;• Links to: Ollama/OCR VM" vertex="1">
+          <mxGeometry height="119.58333333333336" width="326.3157894736842" x="10.526315789473683" y="51.25" as="geometry" />
+        </mxCell>
+        <mxCell id="model-registry-title" parent="chihW9jPaiBSN9GIZ2n2-6" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;" value="MODEL REGISTRY" vertex="1">
+          <mxGeometry height="34.16666666666667" width="336.84210526315786" x="10.526315789473683" y="17.085864197530864" as="geometry" />
+        </mxCell>
+        <mxCell id="chihW9jPaiBSN9GIZ2n2-7" connectable="0" parent="2q2-HafVF5iOtUxQIgAb-10" style="group" value="" vertex="1">
+          <mxGeometry height="256.25" width="347.3684210526316" x="5.263157894736842" y="485.93098765432103" as="geometry" />
+        </mxCell>
+        <mxCell id="llm-orchestrator-box" parent="chihW9jPaiBSN9GIZ2n2-7" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="256.25" width="347.3684210526316" as="geometry" />
+        </mxCell>
+        <mxCell id="llm-orchestrator-title" parent="chihW9jPaiBSN9GIZ2n2-7" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;" value="LLM ORCHESTRATION LAYER" vertex="1">
+          <mxGeometry height="34.16666666666667" width="336.84210526315786" x="5.263157894736842" y="-0.0025308641975285624" as="geometry" />
+        </mxCell>
+        <mxCell id="llm-orchestrator-desc" parent="chihW9jPaiBSN9GIZ2n2-7" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="• Combines:&#xa;  - Knowledge Graph (Neo4j)&#xa;  - Vector Search (Qdrant)&#xa;  - SLM Agents (Ollama)&#xa;• Context fusion engine&#xa;• Semantic + structural reasoning&#xa;• GraphRAG integration&#xa;• Multi-agent coordination&#xa;• Prompt engineering pipeline" vertex="1">
+          <mxGeometry height="187.91666666666669" width="326.3157894736842" x="10.526315789473683" y="42.705802469135804" as="geometry" />
+        </mxCell>
+        <mxCell id="2q2-HafVF5iOtUxQIgAb-11" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="200" width="240" x="-480" y="3174" as="geometry" />
+        </mxCell>
+        <mxCell id="api-gateway-box" parent="2q2-HafVF5iOtUxQIgAb-11" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="200" width="240" as="geometry" />
+        </mxCell>
+        <mxCell id="api-gateway-title" parent="2q2-HafVF5iOtUxQIgAb-11" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;" value="🚪 API GATEWAY LAYER" vertex="1">
+          <mxGeometry height="30" width="227.36842105263156" x="6.31578947368421" y="2" as="geometry" />
+        </mxCell>
+        <mxCell id="api-gateway-desc" parent="2q2-HafVF5iOtUxQIgAb-11" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="&lt;b&gt;Function:&lt;/b&gt; Multi-client access control&#xa;&#xa;&lt;b&gt;Features:&lt;/b&gt;&#xa;• Authentication/Authorization (OAuth2, JWT)&#xa;• Rate limiting per client&#xa;• Request routing to microservices&#xa;• API versioning (v1, v2)&#xa;• Load balancing&#xa;&#xa;&lt;b&gt;Tools:&lt;/b&gt; Kong, Traefik, or FastAPI-based&#xa;&lt;b&gt;Position:&lt;/b&gt; Before backend API services" vertex="1">
+          <mxGeometry height="120" width="214.73684210526312" x="12.63157894736842" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2q2-HafVF5iOtUxQIgAb-12" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="320" width="380" x="1290" y="2010" as="geometry" />
+        </mxCell>
+        <mxCell id="data-products-box" parent="2q2-HafVF5iOtUxQIgAb-12" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="320" width="380" as="geometry" />
+        </mxCell>
+        <mxCell id="data-products-title" parent="2q2-HafVF5iOtUxQIgAb-12" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;fontColor=#d6b656;" value="📦 DATA PRODUCTS (Gold Layer)" vertex="1">
+          <mxGeometry height="30" width="360" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="data-products-list" parent="2q2-HafVF5iOtUxQIgAb-12" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;" value="&lt;b&gt;Defined Products:&lt;/b&gt;&#xa;&#xa;1. &lt;b&gt;Wind Turbine Health Score&lt;/b&gt;&#xa;   Sources: PostgreSQL + Neo4j + TimescaleDB&#xa;   Owner: Asset Management Team&#xa;   SLA: 5min latency, 99% accuracy&#xa;&#xa;2. &lt;b&gt;Maintenance Prediction&lt;/b&gt;&#xa;   Sources: ML Models + Feature Store&#xa;   Owner: Maintenance Team&#xa;   SLA: Daily updates, 85% precision&#xa;&#xa;3. &lt;b&gt;Energy Performance Dashboard&lt;/b&gt;&#xa;   Sources: TimescaleDB + PostgreSQL&#xa;   Owner: Operations Team&#xa;&#xa;4. &lt;b&gt;Document Knowledge Base&lt;/b&gt;&#xa;   Sources: OpenSearch + Qdrant + Neo4j&#xa;   Owner: Data Science Team&#xa;&#xa;5. &lt;b&gt;Trust-Verified Audit Trail&lt;/b&gt;&#xa;   Sources: Blockchain + PostgreSQL&#xa;   Owner: Compliance Team" vertex="1">
+          <mxGeometry height="275" width="340" x="20" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="4Dim1z1FTXBkNwsv1a9v-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Tool Calling" vertex="1">
+          <mxGeometry height="40" width="160" x="1480.94" y="3154" as="geometry" />
+        </mxCell>
+        <mxCell id="QplySb1bZqR5-h6napvQ-1" edge="1" parent="1" source="silver-layer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;dashed=1;strokeWidth=3;fillColor=#f5f5f5;strokeColor=#666666;exitX=0;exitY=0.25;exitDx=0;exitDy=0;" target="ncSLcqAT0crpOTKanCex-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="doc-parsing-tools-note" parent="1" style="text;html=1;strokeColor=#b85450;fillColor=#f8cecc;align=left;verticalAlign=top;whiteSpace=wrap;rounded=1;fontSize=9;fontStyle=1;" value="&lt;b&gt;Document Parsing Tools:&lt;/b&gt;&#xa;• docling (layout-aware)&#xa;• unstructured.io (multi-format)&#xa;• open-parse (structure extraction)" vertex="1">
+          <mxGeometry height="60" width="200" x="80" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="chihW9jPaiBSN9GIZ2n2-2" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="250" width="320" x="-199.06" y="3154" as="geometry" />
+        </mxCell>
+        <mxCell id="agent-memory-service-box" parent="chihW9jPaiBSN9GIZ2n2-2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="250" width="320" as="geometry" />
+        </mxCell>
+        <mxCell id="agent-memory-service-title" parent="chihW9jPaiBSN9GIZ2n2-2" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;fontColor=#9673a6;" value="🧠 AGENT MEMORY SERVICE" vertex="1">
+          <mxGeometry height="30" width="303.1578947368421" x="8.421052631578945" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="agent-memory-service-desc" parent="chihW9jPaiBSN9GIZ2n2-2" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="&lt;b&gt;Purpose:&lt;/b&gt; Long-term agent state and episodic memory&#xa;&#xa;&lt;b&gt;Stores:&lt;/b&gt;&#xa;• Past agent decisions and reasoning traces&#xa;• Tool call history and results&#xa;• User feedback and corrections&#xa;• Incident learnings and patterns&#xa;• Working memory (active context)&#xa;• Episodic memory (historical events)&#xa;&#xa;&lt;b&gt;Technologies:&lt;/b&gt;&#xa;• memodb/memobase (temporal-semantic-relational)&#xa;• MemoriesDB (time-series + vector + graph)&#xa;&#xa;&lt;b&gt;Integration:&lt;/b&gt; Agents query via MCP or REST API" vertex="1">
+          <mxGeometry height="165" width="277.8947368421052" x="21.052631578947366" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="chihW9jPaiBSN9GIZ2n2-8" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="360" width="320" x="600.94" y="3154" as="geometry" />
+        </mxCell>
+        <mxCell id="context-prompt-layer-box" parent="chihW9jPaiBSN9GIZ2n2-8" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff4e6;strokeColor=#d79b00;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="360" width="320" as="geometry" />
+        </mxCell>
+        <mxCell id="context-prompt-layer-title" parent="chihW9jPaiBSN9GIZ2n2-8" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;fontColor=#d79b00;" value="📝 CONTEXT &amp; PROMPT ENGINEERING" vertex="1">
+          <mxGeometry height="33.75" width="303.1578947368421" x="8.421052631578947" y="11.25" as="geometry" />
+        </mxCell>
+        <mxCell id="context-prompt-layer-desc" parent="chihW9jPaiBSN9GIZ2n2-8" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="&lt;b&gt;Purpose:&lt;/b&gt; Optimize LLM input construction&#xa;&#xa;&lt;b&gt;Functions:&lt;/b&gt;&#xa;• RAG context assembly (Qdrant + Neo4j results)&#xa;• Agent memory integration (recent decisions)&#xa;• Prompt template management&#xa;• Context window optimization (compress/prioritize)&#xa;• Few-shot example selection&#xa;• Dynamic cheatsheet patterns (ACE framework)&#xa;&#xa;&lt;b&gt;Technologies:&lt;/b&gt;&#xa;• Acontext (adaptive context engineering)&#xa;• DSPy (prompt optimization)&#xa;• 🆕 MIPRO (multi-prompt mini-batch opt)&#xa;• 🆕 PATH (context-aware hierarchy)&#xa;• LangChain (templates)&#xa;• guidance (constrained generation)&#xa;&#xa;&lt;b&gt;Input:&lt;/b&gt; Agent intent + Retrieved docs + Memory&#xa;&lt;b&gt;Output:&lt;/b&gt; Optimized prompt for LLM" vertex="1">
+          <mxGeometry height="298.125" width="294.7368421052631" x="16.842105263157894" y="50.625" as="geometry" />
+        </mxCell>
+        <mxCell id="chihW9jPaiBSN9GIZ2n2-9" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="360" width="280" x="960.94" y="3154" as="geometry" />
+        </mxCell>
+        <mxCell id="agent-orchestration-box" parent="chihW9jPaiBSN9GIZ2n2-9" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="360" width="279.99999999999994" as="geometry" />
+        </mxCell>
+        <mxCell id="agent-orchestration-title" parent="chihW9jPaiBSN9GIZ2n2-9" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;fontColor=#82b366;" value="🤖 AGENT ORCHESTRATION" vertex="1">
+          <mxGeometry height="38.57142857142858" width="265.26315789473676" x="7.368421052631577" y="12.857142857142858" as="geometry" />
+        </mxCell>
+        <mxCell id="agent-orchestration-desc" parent="chihW9jPaiBSN9GIZ2n2-9" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="&lt;b&gt;Purpose:&lt;/b&gt; Multi-agent workflow coordination&#xa;&#xa;&lt;b&gt;Functions:&lt;/b&gt;&#xa;• Agent communication and handoffs&#xa;• Workflow graph execution (DAGs)&#xa;• Task decomposition and delegation&#xa;• Parallel agent execution&#xa;• Consensus and voting mechanisms&#xa;• Error handling and retry logic&#xa;• 🆕 Manager-Worker hierarchy (Insight Agents 2025)&#xa;• 🆕 OOD detection for routing (Bai et al.)&#xa;&#xa;&lt;b&gt;Technologies:&lt;/b&gt;&#xa;• LangGraph (state machine workflows)&#xa;• CrewAI (multi-agent teams)&#xa;• AutoGPT patterns&#xa;&#xa;&lt;b&gt;Coordinates:&lt;/b&gt;&#xa;Trust Agent ↔ Anomaly Agent ↔ Maintenance Agent" vertex="1">
+          <mxGeometry height="276.42857142857144" width="250.52631578947367" x="14.736842105263154" y="57.85714285714286" as="geometry" />
+        </mxCell>
+        <mxCell id="chihW9jPaiBSN9GIZ2n2-12" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="data-products-box">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2100" y="2170" />
+            </Array>
+            <mxPoint x="2100" y="2170" as="sourcePoint" />
+            <mxPoint x="1700" y="2220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="chihW9jPaiBSN9GIZ2n2-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#CC0000;" value="Rule Based Workflows - n8n + SLMs" vertex="1">
+          <mxGeometry height="45" width="100" x="640" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="Zsz9RwKtrzXqHt_zva4h-2" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="280" width="480" x="-1000" y="3174" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-interface-layer-box" parent="Zsz9RwKtrzXqHt_zva4h-2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="280" width="480" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-interface-layer-title" parent="Zsz9RwKtrzXqHt_zva4h-2" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;fontColor=#666666;" value="🔌 MODEL CONTEXT PROTOCOL (MCP) INTERFACE LAYER" vertex="1">
+          <mxGeometry height="30" width="468.2926829268292" x="5.853658536585366" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-interface-layer-desc" parent="Zsz9RwKtrzXqHt_zva4h-2" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;" value="&lt;b&gt;Purpose:&lt;/b&gt; Standardized interface (USB-C for AI) exposing all data sources to LLM agents&#xa;&#xa;&lt;b&gt;MCP Servers:&lt;/b&gt;&#xa;• PostgreSQL MCP Server (port 5000) - Metadata catalog, quality scores&#xa;• Neo4j MCP Server (port 5001) - Knowledge graph traversal, relationships&#xa;• Qdrant MCP Server (port 5002) - Vector similarity search, embeddings&#xa;• TimescaleDB MCP Server (port 5003) - Time-series sensor data&#xa;• MinIO MCP Server (port 5004) - Document/file access&#xa;• OpenSearch MCP Server (port 5005) - Full-text search&#xa;• Blockchain MCP Server (port 5006) - Trust verification, audit trails&#xa;&#xa;&lt;b&gt;Protocol:&lt;/b&gt;&#xa;• Client-server architecture via HTTP/WebSocket&#xa;• Tools: query_catalog(), graph_traverse(), vector_search(), get_document()&#xa;• Resources: Database schemas, API endpoints exposed as tools&#xa;&#xa;&lt;b&gt;Benefits:&lt;/b&gt; Unified access, versioning, authentication, observability&#xa;&lt;b&gt;Implementation:&lt;/b&gt; Phase 5 (Week 8) - After GraphRAG stabilization" vertex="1">
+          <mxGeometry height="225" width="456.58536585365846" x="11.707317073170731" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="5OO9TdlwxqS2JKIImMYQ-1" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="300" width="380" x="1680" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="tabular-review-box" parent="5OO9TdlwxqS2JKIImMYQ-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=5;" value="" vertex="1">
+          <mxGeometry height="300" width="380" as="geometry" />
+        </mxCell>
+        <mxCell id="tabular-review-title" parent="5OO9TdlwxqS2JKIImMYQ-1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=13;fontColor=#6c8ebf;" value="📊 TABULAR REVIEW - Manual QA Interface" vertex="1">
+          <mxGeometry height="25" width="360" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="tabular-review-desc" parent="5OO9TdlwxqS2JKIImMYQ-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;" value="&lt;b&gt;Purpose:&lt;/b&gt; Parallel UI for human review of complex documents&lt;br&gt;&lt;br&gt;&lt;b&gt;Document Types Routed Here:&lt;/b&gt;&lt;br&gt;• Contracts &amp; Legal documents&lt;br&gt;• Financial reports requiring verification&lt;br&gt;• Complex tables needing validation&lt;br&gt;&lt;br&gt;&lt;b&gt;Tech Stack:&lt;/b&gt;&lt;br&gt;• Docling: High-fidelity PDF→Markdown conversion&lt;br&gt;• Google Gemini: AI-powered extraction&lt;br&gt;• React UI: Spreadsheet interface for bulk review&lt;br&gt;• Source verification with citation highlighting&lt;br&gt;• Chat analyst for dataset queries&lt;br&gt;&lt;br&gt;&lt;b&gt;Integration:&lt;/b&gt;&lt;br&gt;← From: OCR Pipeline (specific doc types)&lt;br&gt;→ To: Kafka Event Bus (validated results)&lt;br&gt;&lt;br&gt;&lt;b&gt;Benefits:&lt;/b&gt; Human-in-the-loop QA, Citation verification, Complex document handling" vertex="1">
+          <mxGeometry height="250" width="355" x="15" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="5OO9TdlwxqS2JKIImMYQ-5" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="75" width="680" x="-2003" y="1480" as="geometry" />
+        </mxCell>
+        <mxCell id="memori-layer-box" parent="5OO9TdlwxqS2JKIImMYQ-5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=4;" value="" vertex="1">
+          <mxGeometry height="75" width="680" as="geometry" />
+        </mxCell>
+        <mxCell id="memori-layer-title" parent="5OO9TdlwxqS2JKIImMYQ-5" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;fontColor=#9673a6;" value="🧠 MEMORI - Agent Memory Layer" vertex="1">
+          <mxGeometry height="20" width="660" x="10" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="memori-layer-desc" parent="5OO9TdlwxqS2JKIImMYQ-5" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;" value="• SQL-native memory storage (PostgreSQL) • Conversation history &amp; context • Entity/Process attribution tracking • Session management • Semantic memory search • Integrates: OpenAI/Anthropic/Gemini/Local LLMs" vertex="1">
+          <mxGeometry height="42" width="660" x="10" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="5OO9TdlwxqS2JKIImMYQ-8" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="160" width="380" x="2860" y="2470" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-87" parent="5OO9TdlwxqS2JKIImMYQ-8" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="160" width="380" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-88" parent="5OO9TdlwxqS2JKIImMYQ-8" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;" value="PERFORMANCE METRICS" vertex="1">
+          <mxGeometry height="20" width="360" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-89" parent="5OO9TdlwxqS2JKIImMYQ-8" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="• Average: 30-60s per 10-page document&#xa;• OCR: 2-3s per page (GPU-accelerated)&#xa;• Table processing: 5-10s per complex table&#xa;• Image classification: 1-2s per image&#xa;• Success rate: 95%+ for clean documents&#xa;• Throughput: 100-200 docs/hour (parallel)&#xa;• Confidence threshold: 85% (configurable)" vertex="1">
+          <mxGeometry height="115" width="360" x="10" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="5OO9TdlwxqS2JKIImMYQ-9" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="160" width="380" x="3270" y="2470" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-90" parent="5OO9TdlwxqS2JKIImMYQ-9" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="160" width="380" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-91" parent="5OO9TdlwxqS2JKIImMYQ-9" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;" value="KEY TOOLS &amp; TECHNOLOGIES" vertex="1">
+          <mxGeometry height="20" width="360" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-92" parent="5OO9TdlwxqS2JKIImMYQ-9" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="• Layout: LayoutParser, Detectron2, YOLOv8&#xa;• OCR: PaddleOCR, EasyOCR, Tesseract&#xa;• Vision LLMs: GPT-4V, Claude-3, Florence-2&#xa;• Tables: Table Transformer, Camelot&#xa;• Charts: Deplot, MatPlotLib extraction&#xa;• NER: SpaCy, Flair, Hugging Face&#xa;• Orchestration: Prefect, Airflow, Celery" vertex="1">
+          <mxGeometry height="115" width="360" x="10" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="5OO9TdlwxqS2JKIImMYQ-10" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="160" width="380" x="3680" y="2470" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-93" parent="5OO9TdlwxqS2JKIImMYQ-10" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="160" width="380" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-94" parent="5OO9TdlwxqS2JKIImMYQ-10" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;" value="ARCHITECTURE INTEGRATION POINTS" vertex="1">
+          <mxGeometry height="20" width="360" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-95" parent="5OO9TdlwxqS2JKIImMYQ-10" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;" value="• Ontology Repository → Type classification&#xa;• Quality Pipeline → Input validation&#xa;• GraphRAG → Markdown chunks for context&#xa;• Provenance Tracker → UUID linkage&#xa;• Document Processor Plugins → Extensibility&#xa;• Neo4j → Relationship storage&#xa;• Qdrant → Embedding search" vertex="1">
+          <mxGeometry height="115" width="360" x="10" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="5OO9TdlwxqS2JKIImMYQ-11" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="60" width="1200" x="2850" y="2375.19" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-85" parent="5OO9TdlwxqS2JKIImMYQ-11" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="60" width="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-86" parent="5OO9TdlwxqS2JKIImMYQ-11" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=16;fontColor=#82b366;" value="✅ DOCUMENT FULLY PROCESSED AND READY FOR POLYGLOT ROUTING ✅" vertex="1">
+          <mxGeometry height="30" width="1160" x="20" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="pc4f4pJkd1U11qxyVijL-1" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="220" width="1220" x="2850" y="2095" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-82" parent="pc4f4pJkd1U11qxyVijL-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="220" width="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-83" parent="pc4f4pJkd1U11qxyVijL-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;" value="STEP 13: Post-Processing &amp;amp; Verification (Quality Assurance)" vertex="1">
+          <mxGeometry height="25" width="1179.3333333333333" x="20.333333333333332" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="Aoyik-QHf3oLetiOYhDP-84" parent="pc4f4pJkd1U11qxyVijL-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="DATA VALIDATION: All required fields populated, cross-references resolved, format consistency checks&#xa;STORAGE VERIFICATION: Confirm writes to all target databases, validate embeddings generated, check blockchain entry recorded&#xa;COMPLETENESS CHECK: All pages processed, all elements extracted, no orphaned assets&#xa;ERROR HANDLING: Log failures with context, retry transient errors, alert on critical failures&#xa;METRICS COLLECTION: Processing time per step, confidence scores, storage sizes, success/failure rates&#xa;&#xa;FINAL OUTPUT:&#xa;• Success/failure status with detailed report&#xa;• Processing manifest with all artifacts and their locations&#xa;• Quality metrics report (confidence scores, coverage, completeness)&#xa;• Searchable/queryable document in all polyglot storage systems&#xa;• Ready for GraphRAG retrieval and multi-agent queries" vertex="1">
+          <mxGeometry height="150" width="1179.3333333333333" x="20.333333333333332" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pc4f4pJkd1U11qxyVijL-2" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="200" width="1200" x="2860" y="1765" as="geometry" />
+        </mxCell>
+        <mxCell id="semantic-chunking-new-box" parent="pc4f4pJkd1U11qxyVijL-2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#82b366;strokeWidth=4;" value="" vertex="1">
+          <mxGeometry height="200" width="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="semantic-chunking-new-title" parent="pc4f4pJkd1U11qxyVijL-2" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=16;fontColor=#82b366;" value="STEP 12: SEMANTIC CHUNKING &amp;amp; EMBEDDING PREP (IMPLEMENTED)" vertex="1">
+          <mxGeometry height="30" width="1180" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="semantic-chunking-new-content" parent="pc4f4pJkd1U11qxyVijL-2" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="• Document Classification &amp; Format-Specific Parsing (Docling, MarkItDown, unstructured.io)&lt;br&gt;• Metadata Extraction (preserve structure, hierarchy, context)&lt;br&gt;• Text Cleaning &amp; Normalization&lt;br&gt;• 🆕 Semantic Chunking Strategy:&lt;br&gt;  └─ Respect paragraph/section boundaries (no mid-sentence cuts)&lt;br&gt;  └─ Hierarchical chunking (preserve document structure)&lt;br&gt;  └─ Sliding window overlap for context continuity (10-15% overlap)&lt;br&gt;• Chunk Size Optimization (LLM context window aware)&lt;br&gt;• Embedding Generation → Qdrant" vertex="1">
+          <mxGeometry height="140" width="1160" x="20" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="pc4f4pJkd1U11qxyVijL-3" edge="1" parent="1" source="semantic-chunking-new-box" style="endArrow=classic;html=1;strokeWidth=3;strokeColor=#d79b00;entryX=0.491;entryY=0.014;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.492;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="Aoyik-QHf3oLetiOYhDP-82">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="3470" y="1684" as="sourcePoint" />
+            <mxPoint x="3470" y="1775" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="agentic-query-agent-group-v2" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="260" width="920" x="40" y="2370" as="geometry" />
+        </mxCell>
+        <mxCell id="agentic-query-agent-box-v2" parent="agentic-query-agent-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=4;" value="" vertex="1">
+          <mxGeometry height="260" width="920" as="geometry" />
+        </mxCell>
+        <mxCell id="agentic-query-agent-title-v2" parent="agentic-query-agent-group-v2" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;fontColor=#82b366;" value="✅ AGENTIC QUERY AGENT (IMPLEMENTED)" vertex="1">
+          <mxGeometry height="35.45454545454545" width="880" x="20" y="11.818181818181818" as="geometry" />
+        </mxCell>
+        <mxCell id="agentic-query-agent-content-v2" parent="agentic-query-agent-group-v2" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" value="• Dynamic Query Construction (not template-based)&lt;br&gt;  └─ Analyze task and required queries using LLM&lt;br&gt;  └─ Construct queries on-demand based on user intent and data schema&lt;br&gt;  └─ Add filters and adjust search terms automatically&lt;br&gt;&lt;br&gt;• Multi-Collection Intelligent Routing&lt;br&gt;  └─ Understands structure of all collections&lt;br&gt;  └─ Decides which data collections to query based on question&lt;br&gt;&lt;br&gt;• Evaluation and Retry Loops&lt;br&gt;  └─ Evaluates retrieved information within context&lt;br&gt;  └─ Try different knowledge source or new query if missing info&lt;br&gt;&lt;br&gt;• Contextual Awareness&lt;br&gt;  └─ Maintains conversation history for follow-up questions" vertex="1">
+          <mxGeometry height="213.82" width="860" x="30" y="42.18" as="geometry" />
+        </mxCell>
+        <mxCell id="memory-mgmt-group-v2" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="180" width="2070" x="-550" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="memory-mgmt-box-v2" parent="memory-mgmt-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#82b366;strokeWidth=5;" value="" vertex="1">
+          <mxGeometry height="180" width="2070" as="geometry" />
+        </mxCell>
+        <mxCell id="memory-mgmt-title-v2" parent="memory-mgmt-group-v2" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=15;fontColor=#82b366;" value="✅ MEMORY MANAGEMENT LAYER (IMPLEMENTED)" vertex="1">
+          <mxGeometry height="30" width="2030" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="memory-working-box-v2" parent="memory-mgmt-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" value="&lt;b&gt;WORKING MEMORY&lt;/b&gt;&lt;br&gt;• Task context&lt;br&gt;• Parameters&lt;br&gt;• Intermediate results&lt;br&gt;🛠️ Redis, Mem0" vertex="1">
+          <mxGeometry height="110" width="240" x="30" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="memory-longterm-box-v2" parent="memory-mgmt-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" value="&lt;b&gt;LONG-TERM MEMORY&lt;/b&gt;&lt;br&gt;• Episodic (past events)&lt;br&gt;• Semantic (knowledge)&lt;br&gt;• Procedural (workflows)&lt;br&gt;🛠️ memobase, Memori, Neo4j" vertex="1">
+          <mxGeometry height="110" width="240" x="300" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="memory-context-box-v2" parent="memory-mgmt-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" value="&lt;b&gt;CONTEXT WINDOW MANAGER&lt;/b&gt;&lt;br&gt;• Infinite context&lt;br&gt;• Smart compression&lt;br&gt;• Relevant retrieval&lt;br&gt;🛠️ Acontext, LLMLingua" vertex="1">
+          <mxGeometry height="110" width="280" x="570" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="memory-state-box-v2" parent="memory-mgmt-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" value="&lt;b&gt;AGENT STATE PERSISTENCE&lt;/b&gt;&lt;br&gt;• Save/load task state&lt;br&gt;• Resume from checkpoint&lt;br&gt;• Cross-session continuity&lt;br&gt;• Tool: PostgreSQL + memobase" vertex="1">
+          <mxGeometry height="110" width="280" x="880" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="memory-retrieval-box-v2" parent="memory-mgmt-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" value="&lt;b&gt;MEMORY RETRIEVAL&lt;/b&gt;&lt;br&gt;• Query past experiences&lt;br&gt;• Pattern matching&lt;br&gt;• Similarity search&lt;br&gt;🛠️ Qdrant, EmbedAnything" vertex="1">
+          <mxGeometry height="110" width="240" x="1190" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="memory-governance-box-v2" parent="memory-mgmt-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" value="&lt;b&gt;MEMORY GOVERNANCE&lt;/b&gt;&lt;br&gt;• Retention policies&lt;br&gt;• Privacy controls&lt;br&gt;• Cleanup automation&lt;br&gt;• Access control" vertex="1">
+          <mxGeometry height="110" width="240" x="1460" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="memory-note-v2" parent="memory-mgmt-group-v2" style="text;html=1;strokeColor=#9673a6;fillColor=#ffffff;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=10;fontStyle=2;" value="&lt;b&gt;Purpose:&lt;/b&gt; Enables agents to maintain state across sessions, manage infinite context windows, and learn from past interactions.&lt;br&gt;&lt;b&gt;Tools:&lt;/b&gt; Acontext (infinite context), memobase (persistent memory), Memori (memory-augmented learning)" vertex="1">
+          <mxGeometry height="110" width="310" x="1730" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="evaluation-infra-group-v2" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="550" width="1480" x="-2755" y="2510" as="geometry" />
+        </mxCell>
+        <mxCell id="evaluation-infra-box-v2" parent="evaluation-infra-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffff00;strokeColor=#d6b656;strokeWidth=5;" value="" vertex="1">
+          <mxGeometry height="550" width="1480" as="geometry" />
+        </mxCell>
+        <mxCell id="evaluation-infra-title-v2" parent="evaluation-infra-group-v2" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=15;fontColor=#d6b656;" value="EVALUATION &amp;amp; EXPERIMENTATION INFRASTRUCTURE (PLANNED)" vertex="1">
+          <mxGeometry height="40" width="1440" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="eval-metrics-box-v2" parent="evaluation-infra-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;" value="&lt;b&gt;PERFORMANCE METRICS&lt;/b&gt;&lt;br&gt;• Cost tracking&lt;br&gt;• Latency monitoring&lt;br&gt;• TTFT (Time to First Token)&lt;br&gt;• Token usage&lt;br&gt;• Eval scores" vertex="1">
+          <mxGeometry height="150" width="260" x="30" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="eval-dataset-box-v2" parent="evaluation-infra-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;" value="&lt;b&gt;EVAL DATASETS&lt;/b&gt;&lt;br&gt;• Golden datasets&lt;br&gt;• Test cases&lt;br&gt;• Edge cases&lt;br&gt;• Regression tests&lt;br&gt;• Benchmark suites" vertex="1">
+          <mxGeometry height="150" width="260" x="320" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="eval-human-feedback-box-v2" parent="evaluation-infra-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;" value="&lt;b&gt;HUMAN FEEDBACK&lt;/b&gt;&lt;br&gt;• Thumbs up/down&lt;br&gt;• Quality ratings&lt;br&gt;• Expert annotations&lt;br&gt;• Feedback collection UI&lt;br&gt;• RLHF integration" vertex="1">
+          <mxGeometry height="150" width="260" x="610" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="eval-prompt-eng-box-v2" parent="evaluation-infra-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;" value="&lt;b&gt;PROMPT ENGINEERING&lt;/b&gt;&lt;br&gt;• Template library&lt;br&gt;• Version control&lt;br&gt;• Performance tracking&lt;br&gt;• Iteration cycle&lt;br&gt;• Best practice catalog" vertex="1">
+          <mxGeometry height="150" width="260" x="900" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="eval-production-mon-box-v2" parent="evaluation-infra-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;" value="&lt;b&gt;PRODUCTION MONITORING&lt;/b&gt;&lt;br&gt;• Real-time alerts&lt;br&gt;• Error tracking&lt;br&gt;• Quality drift detection&lt;br&gt;• Cost anomalies&lt;br&gt;• Performance degradation" vertex="1">
+          <mxGeometry height="150" width="260" x="1190" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="eval-workflow-box-v2" parent="evaluation-infra-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d79b00;strokeWidth=3;align=left;" value="&lt;b&gt;EVALUATION WORKFLOW&lt;/b&gt;&lt;br&gt;1. Define Performance Metrics&lt;br&gt;2. Build PoC / Prototype&lt;br&gt;3. Run Evals on Traces&lt;br&gt;4. Collect Human Feedback&lt;br&gt;5. Iterate on Prompts/Model&lt;br&gt;6. A/B Test Changes&lt;br&gt;7. Deploy to Production&lt;br&gt;8. Monitor &amp; Alert&lt;br&gt;9. Continuous Improvement Loop" vertex="1">
+          <mxGeometry height="180" width="680" x="30" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="eval-note-v2" parent="evaluation-infra-group-v2" style="text;html=1;strokeColor=#d79b00;fillColor=#ffffff;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=10;fontStyle=2;" value="&lt;b&gt;Integration:&lt;/b&gt; Works with OTEL Collector for trace-based evals, Tempo for trace storage, Grafana for visualization&lt;br&gt;&lt;b&gt;Tools:&lt;/b&gt; Dolphin (evaluation framework), LangSmith, Arize, Phoenix&lt;br&gt;&lt;b&gt;Key Insight:&lt;/b&gt; Evaluation-driven development prevents prompt regression and ensures quality" vertex="1">
+          <mxGeometry height="70" width="1420" x="30" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="eval-framework-box" parent="evaluation-infra-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=3;dashed=1;" value="" vertex="1">
+          <mxGeometry height="180" width="660" x="745" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="eval-framework-title" parent="evaluation-infra-group-v2" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;" value="EVALUATION FRAMEWORK&lt;br&gt;&lt;i&gt;(Li et al. 2026)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="35" width="640" x="755" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="eval-component" parent="evaluation-infra-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=9;" value="Component Evaluation&lt;br&gt;Per-pipeline-stage QA" vertex="1">
+          <mxGeometry height="40" width="130" x="755" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="eval-e2e" parent="evaluation-infra-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=9;" value="E2E RAG Evaluation&lt;br&gt;Retrieval + generation" vertex="1">
+          <mxGeometry height="40" width="130" x="895" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="eval-sweep" parent="evaluation-infra-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=9;" value="Config Sweep&lt;br&gt;Chunk×Embed×Search×Rerank" vertex="1">
+          <mxGeometry height="40" width="150" x="1035" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="eval-grading" parent="evaluation-infra-group-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=9;" value="AI + Human Grading&lt;br&gt;Bootstrap CI, rubrics" vertex="1">
+          <mxGeometry height="40" width="120" x="1195" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="eval-dimensions" parent="evaluation-infra-group-v2" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;fontStyle=2;" value="Quality Dimensions: Coverage, Accuracy, Structural Preservation (1-5 scale) | Query Types: Simple, Complex, Ambiguous (de Curtò et al. 2025)" vertex="1">
+          <mxGeometry height="30" width="640" x="755" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="jI6kb9z6ALfC-MQ4kYBw-3" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="95" width="480" x="85" y="-225.5" as="geometry" />
+        </mxCell>
+        <mxCell id="jI6kb9z6ALfC-MQ4kYBw-1" parent="jI6kb9z6ALfC-MQ4kYBw-3" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;fontColor=#ff0000;" value="🔴 CYBERSECURITY &amp; THREAT DETECTION (Mazare 2024, Al Abdulwahid 2024, Li 2025)" vertex="1">
+          <mxGeometry height="20" width="475" x="5" as="geometry" />
+        </mxCell>
+        <mxCell id="jI6kb9z6ALfC-MQ4kYBw-2" parent="jI6kb9z6ALfC-MQ4kYBw-3" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;" value="• Real-time FDI Attack Detection (SCADA ingestion)&lt;br&gt;• RL-Based Adaptive Response (Actor-critic + Barrier Lyapunov)&lt;br&gt;• HATDRS: 95.4% accuracy, 97.2% detection, 3.1% FP&lt;br&gt;• System Security Index monitoring&lt;br&gt;• Blockchain tamper detection integration&lt;br&gt;• 🆕 CIAA Framework (Confidentiality Integrity Availability Accountability) - MAAIS 2025&lt;br&gt;• 🆕 Game-theoretic cyber resilience (Li 2025)" vertex="1">
+          <mxGeometry height="75" width="480" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-security-layer" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="200" width="480" x="-1100" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-security-box" parent="lit-v4-security-layer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=4;" value="" vertex="1">
+          <mxGeometry height="200" width="480" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-security-title" parent="lit-v4-security-layer" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;fontColor=#b85450;" value="🛡️ AGENTIC SECURITY LAYER (A2AS/SAGA/TRiSM - NEW)" vertex="1">
+          <mxGeometry height="25" width="460" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-security-desc" parent="lit-v4-security-layer" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;" value="&lt;b&gt;From Literature:&lt;/b&gt; A2AS Consortium, SAGA, TRiSM frameworks&lt;br&gt;&lt;br&gt;• &lt;b&gt;Behavior Certificates&lt;/b&gt;: Enforce agent action policies&lt;br&gt;• &lt;b&gt;Authenticated Prompts&lt;/b&gt;: Context window integrity&lt;br&gt;• &lt;b&gt;Security Boundaries&lt;/b&gt;: Isolate untrusted inputs&lt;br&gt;• &lt;b&gt;In-Context Defenses&lt;/b&gt;: Secure model reasoning&lt;br&gt;• &lt;b&gt;Codified Policies&lt;/b&gt;: Application-specific rules&lt;br&gt;• &lt;b&gt;Defense-in-Depth&lt;/b&gt;: Multi-layer protection&lt;br&gt;&lt;br&gt;&lt;b&gt;Lit:&lt;/b&gt; Neelou 2025, Datta 2025, Ghosh 2025" vertex="1">
+          <mxGeometry height="155" width="460" x="10" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-hallucination" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="180" width="480" x="-1100" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-hallucination-box" parent="lit-v4-hallucination" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="180" width="480" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-hallucination-title" parent="lit-v4-hallucination" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;fontColor=#d6b656;" value="🔍 HALLUCINATION DETECTION (Geometric Taxonomy - NEW)" vertex="1">
+          <mxGeometry height="25" width="460" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-hallucination-desc" parent="lit-v4-hallucination" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;" value="&lt;b&gt;From Literature:&lt;/b&gt; Marín 2026 - Geometric Taxonomy of LLM Hallucinations&lt;br&gt;&lt;br&gt;• &lt;b&gt;Type I (Unfaithfulness)&lt;/b&gt;: Ignores context → SGI metric (AUROC 0.76-0.99)&lt;br&gt;• &lt;b&gt;Type II (Confabulation)&lt;/b&gt;: Invents content → DGI metric (0.96 AUROC)&lt;br&gt;• &lt;b&gt;Type III (Factual Error)&lt;/b&gt;: Wrong facts → External verification required&lt;br&gt;&lt;br&gt;• &lt;b&gt;Integration&lt;/b&gt;: Quality Pipeline → Hallucination Check → Trust Score&lt;br&gt;• &lt;b&gt;Tools&lt;/b&gt;: Embedding-based detection + External fact-checking" vertex="1">
+          <mxGeometry height="135" width="460" x="10" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-evidence-committee" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="160" width="480" x="-1100" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-evidence-box" parent="lit-v4-evidence-committee" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="160" width="480" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-evidence-title" parent="lit-v4-evidence-committee" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;fontColor=#82b366;" value="🗳️ EVIDENCE COMMITTEE (BibAgent - NEW)" vertex="1">
+          <mxGeometry height="25" width="460" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-evidence-desc" parent="lit-v4-evidence-committee" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;" value="&lt;b&gt;From Literature:&lt;/b&gt; Li et al. 2026 - BibAgent Miscitation Detection&lt;br&gt;&lt;br&gt;• &lt;b&gt;Consensus Verification&lt;/b&gt;: Infer validity via downstream citation consensus&lt;br&gt;• &lt;b&gt;Paywalled Source Handling&lt;/b&gt;: Community consensus when sources unavailable&lt;br&gt;• &lt;b&gt;Knowledge-Blank Protocol&lt;/b&gt;: Prevent LLM contamination&lt;br&gt;• &lt;b&gt;Integration&lt;/b&gt;: Trust Scoring → Evidence Committee → Final Score&lt;br&gt;&lt;br&gt;&lt;b&gt;Application&lt;/b&gt;: Data provenance verification, cross-source validation" vertex="1">
+          <mxGeometry height="115" width="460" x="10" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-router" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="180" width="480" x="-1100" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-router-box" parent="lit-v4-router" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="180" width="480" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-router-title" parent="lit-v4-router" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;fontColor=#6c8ebf;" value="🔀 AGENT ROUTER &amp; QUERY DECOMPOSITION (NEW)" vertex="1">
+          <mxGeometry height="25" width="460" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-router-desc" parent="lit-v4-router" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;" value="&lt;b&gt;From Literature:&lt;/b&gt; Insight Agents (Amazon SIGIR 2025), Cursor Architecture&lt;br&gt;&lt;br&gt;• &lt;b&gt;Manager-Worker Hierarchy&lt;/b&gt;: Route queries to specialist agents&lt;br&gt;• &lt;b&gt;OOD Detection&lt;/b&gt;: Autoencoder-based out-of-distribution detection&lt;br&gt;• &lt;b&gt;BERT-Based Routing&lt;/b&gt;: Lightweight routing avoids unnecessary LLM calls&lt;br&gt;• &lt;b&gt;Query Decomposition&lt;/b&gt;: Divide-and-conquer for complex requests&lt;br&gt;• &lt;b&gt;Context Compaction&lt;/b&gt;: MoE + speculative decoding (efficiency)&lt;br&gt;&lt;br&gt;&lt;b&gt;Lit:&lt;/b&gt; Bai 2025, ByteByteGo Cursor Architecture" vertex="1">
+          <mxGeometry height="135" width="460" x="10" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-prompt-opt" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="180" width="480" x="-1100" y="1290" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-prompt-box" parent="lit-v4-prompt-opt" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff4e6;strokeColor=#d79b00;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="180" width="480" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-prompt-title" parent="lit-v4-prompt-opt" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;fontColor=#d79b00;" value="⚡ AUTOMATED PROMPT OPTIMIZATION (DSPy/MIPRO - NEW)" vertex="1">
+          <mxGeometry height="25" width="460" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-prompt-desc" parent="lit-v4-prompt-opt" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;" value="&lt;b&gt;From Literature:&lt;/b&gt; MIPRO, PATH, BetterTogether, GEPA (2024-2025)&lt;br&gt;&lt;br&gt;• &lt;b&gt;MIPRO&lt;/b&gt;: Multi-prompt optimization with mini-batches&lt;br&gt;• &lt;b&gt;PATH&lt;/b&gt;: Context-aware hierarchy optimization&lt;br&gt;• &lt;b&gt;BetterTogether&lt;/b&gt;: Model + prompt co-optimization&lt;br&gt;• &lt;b&gt;GEPA&lt;/b&gt;: Graph-based evolutionary prompt adaptation&lt;br&gt;&lt;br&gt;• &lt;b&gt;Integration&lt;/b&gt;: Context Engineering Layer → Auto-Tuning → Evaluation&lt;br&gt;• &lt;b&gt;Tools&lt;/b&gt;: DSPy, TextGrad, prompt versioning" vertex="1">
+          <mxGeometry height="135" width="460" x="10" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-dynamics" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="160" width="480" x="-1100" y="1500" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-dynamics-box" parent="lit-v4-dynamics" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="160" width="480" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-dynamics-title" parent="lit-v4-dynamics" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;fontColor=#9673a6;" value="🌊 WORKFLOW DYNAMICS MODELING (WoW - NEW)" vertex="1">
+          <mxGeometry height="25" width="460" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-dynamics-desc" parent="lit-v4-dynamics" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;" value="&lt;b&gt;From Literature:&lt;/b&gt; World of Workflows (Gupta et al. 2026)&lt;br&gt;&lt;br&gt;• &lt;b&gt;Dynamics Blindness&lt;/b&gt;: LLMs fail to predict cascading side effects&lt;br&gt;• &lt;b&gt;Audit Log Integration&lt;/b&gt;: 7x success rate improvement&lt;br&gt;• &lt;b&gt;Hidden Workflow Detection&lt;/b&gt;: Track cascading database effects&lt;br&gt;• &lt;b&gt;State Transition Simulation&lt;/b&gt;: Mental model of hidden changes&lt;br&gt;&lt;br&gt;&lt;b&gt;Integration&lt;/b&gt;: Provenance Tracker → Dynamics Model → Agent Planning" vertex="1">
+          <mxGeometry height="115" width="460" x="10" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-blockchain-iot" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="200" width="360" x="-1030" y="1690" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-blockchain-iot-box" parent="lit-v4-blockchain-iot" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#1e88e5;strokeWidth=4;" value="" vertex="1">
+          <mxGeometry height="170" width="360" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-blockchain-iot-title" parent="lit-v4-blockchain-iot" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;fontColor=#1e88e5;" value="🔗 BLOCKCHAIN-IoT SECURITY LAYER" vertex="1">
+          <mxGeometry height="25" width="345.00000000000006" x="7.500000000000001" y="-2" as="geometry" />
+        </mxCell>
+        <mxCell id="lit-v4-blockchain-iot-desc" parent="lit-v4-blockchain-iot" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;" value="• &lt;b&gt;SDN+Blockchain+Edge Framework&lt;/b&gt;: 98.7% detection accuracy (Aljumah 2025)&lt;br&gt;• &lt;b&gt;BCoT Architecture&lt;/b&gt;: Interoperability, traceability, 5G integration (Dai et al.)&lt;br&gt;• &lt;b&gt;Privacy-Preserving Auditing&lt;/b&gt;: Anonymous verification (Khordadpour 2024)&lt;br&gt;• &lt;b&gt;Hybrid IDS Framework&lt;/b&gt;: Blockchain-secured intrusion detection (Nandanwar 2025)&lt;br&gt;• &lt;b&gt;Attack Countermeasures&lt;/b&gt;: Sybil, oracle, insider threat mitigation (Dwivedi 2021)&lt;br&gt;• &lt;b&gt;Consensus Protocols&lt;/b&gt;: PoW, PoS, PBFT selection criteria (Gugueoth 2023)&lt;div&gt;&lt;br&gt;&lt;b&gt;BSI Integration&lt;/b&gt;: Attack Resistance (A) dimension informed by IoT threat models&lt;br&gt;&lt;b&gt;Gate 3 Enhancement&lt;/b&gt;: Chain-specific IoT performance profiles&lt;/div&gt;" vertex="1">
+          <mxGeometry height="155" width="345.00000000000006" x="7.500000000000001" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-reference-box" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="720" width="520" x="-1680" y="-350" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-reference-bg" parent="tool-reference-box" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=4;" value="" vertex="1">
+          <mxGeometry height="720" width="520" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-reference-title" parent="tool-reference-box" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=16;fontColor=#333333;" value="🛠️ COMPREHENSIVE TOOL REFERENCE (v4.0)" vertex="1">
+          <mxGeometry height="30" width="500" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-reference-content" parent="tool-reference-box" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;" value="&lt;b&gt;📄 DOCUMENT PROCESSING&lt;/b&gt;&lt;br&gt;• Docling (IBM/LF AI) - Layout-aware PDF parsing&lt;br&gt;• open-parse (Filimoa) - Semantic chunking&lt;br&gt;• dots.ocr (Rednote) - High-quality OCR&lt;br&gt;• PaddleOCR/EasyOCR/Tesseract - Multi-engine OCR&lt;br&gt;• Dolphin (ByteDance) - Document VLM parsing&lt;br&gt;&lt;br&gt;&lt;b&gt;🤖 AGENTIC SYSTEMS&lt;/b&gt;&lt;br&gt;• AgentScope (Alibaba) - Multi-agent framework&lt;br&gt;• AutoAgent (HKUDS) - Self-improving agents&lt;br&gt;• LangGraph - State machine workflows&lt;br&gt;• CrewAI - Multi-agent teams&lt;br&gt;• DSPy (Stanford) - Prompt optimization&lt;br&gt;• SQLCoder (Defog.ai) - Text-to-SQL&lt;br&gt;&lt;br&gt;&lt;b&gt;🧠 MEMORY MANAGEMENT&lt;/b&gt;&lt;br&gt;• Acontext - Infinite context management&lt;br&gt;• memobase (MemoDB) - Agent memory DB&lt;br&gt;• Memori (Gibson AI) - Memory-augmented learning&lt;br&gt;• Redis - Working memory (real-time)&lt;br&gt;• Mem0 - Persistent memory layer&lt;br&gt;&lt;br&gt;&lt;b&gt;📊 EVALUATION &amp; OBSERVABILITY&lt;/b&gt;&lt;br&gt;• Phoenix (Arize) - Open-source LLM observability&lt;br&gt;• LangSmith - LangChain tracing&lt;br&gt;• MLflow - Experiment tracking&lt;br&gt;• OTEL Collector - Distributed tracing&lt;br&gt;• Prometheus/Grafana/Loki/Tempo - Observability stack&lt;br&gt;&lt;br&gt;&lt;b&gt;⚡ INFERENCE &amp; EMBEDDINGS&lt;/b&gt;&lt;br&gt;• mini-sglang - Efficient LLM inference&lt;br&gt;• vLLM - High-throughput serving&lt;br&gt;• EmbedAnything (Starlight) - Universal embeddings&lt;br&gt;• hindsight (Vectorize.io) - Query optimization&lt;br&gt;&lt;br&gt;&lt;b&gt;🗄️ DATABASES&lt;/b&gt;&lt;br&gt;• PostgreSQL/TimescaleDB - Relational + Time-series&lt;br&gt;• Neo4j - Knowledge graph&lt;br&gt;• Qdrant - Vector embeddings&lt;br&gt;• OpenSearch - Full-text search&lt;br&gt;• Redis - In-memory cache&lt;br&gt;• Hyperledger Fabric - Blockchain trust&lt;br&gt;&lt;br&gt;&lt;b&gt;📦 DATA QUALITY&lt;/b&gt;&lt;br&gt;• Great Expectations - Data validation&lt;br&gt;• dbt - Data transformation&lt;br&gt;• Kafka - Event streaming&lt;br&gt;&lt;br&gt;&lt;b&gt;📚 LITERATURE-BASED (NEW)&lt;/b&gt;&lt;br&gt;• BibAgent (2026) - Evidence committee&lt;br&gt;• Geometric Taxonomy (Marín 2026) - Hallucination detection&lt;br&gt;• Insight Agents (Amazon) - Manager-worker routing&lt;br&gt;• MIPRO/PATH - Multi-prompt optimization&lt;br&gt;• A2AS/SAGA/TRiSM - Agentic security frameworks" vertex="1">
+          <mxGeometry height="670" width="500" x="10" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="element-router-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="235" width="300" x="4120" y="-200" as="geometry" />
+        </mxCell>
+        <mxCell id="element-router-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;" value="ELEMENT ROUTER&lt;br&gt;&lt;i&gt;(Li et al. 2026)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="30" width="280" x="4130" y="-195" as="geometry" />
+        </mxCell>
+        <mxCell id="router-image-proc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=9;" value="Image Processor&lt;br&gt;Color quant → Multimodal LLM&lt;br&gt;+ Pydantic schema → JSON+NL" vertex="1">
+          <mxGeometry height="40" width="270" x="4135" y="-160" as="geometry" />
+        </mxCell>
+        <mxCell id="router-table-proc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=9;" value="Table Processor&lt;br&gt;Type classify → Schema extract&lt;br&gt;→ Anomaly detect → Dual output" vertex="1">
+          <mxGeometry height="40" width="270" x="4135" y="-110" as="geometry" />
+        </mxCell>
+        <mxCell id="router-text-proc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=9;" value="Text/OCR Pipeline&lt;br&gt;→ Existing STEP 5 (Multi-Engine OCR)" vertex="1">
+          <mxGeometry height="35" width="270" x="4135" y="-60" as="geometry" />
+        </mxCell>
+        <mxCell id="router-composite-proc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=9;" value="Composite Processor&lt;br&gt;Decompose → Preserve spatial → Re-route" vertex="1">
+          <mxGeometry height="35" width="270" x="4135" y="-15" as="geometry" />
+        </mxCell>
+        <mxCell id="router-from-step4" edge="1" parent="1" source="Aoyik-QHf3oLetiOYhDP-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;strokeColor=#6c8ebf;dashed=1;" target="element-router-box" value="Route by type">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="prerag-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="&lt;b&gt;PreRAG: Entity Suggestion&lt;/b&gt;&lt;br&gt;&lt;i&gt;(Pan et al. 2025)&lt;/i&gt;&lt;br&gt;Retrieve candidate entities from&lt;br&gt;wind energy ontology via noun phrase&lt;br&gt;extraction + cosine sim (&gt;0.6)" vertex="1">
+          <mxGeometry height="90" width="220" x="-610" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="postrag-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="&lt;b&gt;PostRAG: Ontology Validation&lt;/b&gt;&lt;br&gt;&lt;i&gt;(Pan et al. 2025)&lt;/i&gt;&lt;br&gt;Match extracted entities vs ontology.&lt;br&gt;Accept (high) / Reject (low) /&lt;br&gt;Flag (borderline → expert review)" vertex="1">
+          <mxGeometry height="90" width="220" x="-610" y="264" as="geometry" />
+        </mxCell>
+        <mxCell id="expert-review-queue" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;dashed=1;" value="&lt;b&gt;Expert Review Queue&lt;/b&gt;&lt;br&gt;Borderline entities flagged&lt;br&gt;for human validation.&lt;br&gt;Approved → extend ontology" vertex="1">
+          <mxGeometry height="70" width="200" x="-600" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="prerag-to-slm" edge="1" parent="1" source="prerag-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;strokeColor=#d6b656;" target="ncSLcqAT0crpOTKanCex-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="slm-to-postrag" edge="1" parent="1" source="rD-P-ZesTSa_RMuKaiLJ-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;strokeColor=#d6b656;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="postrag-box" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="postrag-to-expert" edge="1" parent="1" source="postrag-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1;strokeColor=#b85450;dashed=1;" target="expert-review-queue" value="Flag">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="expert-to-ontology" edge="1" parent="1" source="expert-review-queue" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1;strokeColor=#9673a6;dashed=1;" target="ont-repo-1" value="Extend">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sql-table-reasoning" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" value="&lt;b&gt;SQL-Based Table Reasoning&lt;/b&gt;&lt;br&gt;&lt;i&gt;(TableRAG)&lt;/i&gt;&lt;br&gt;SCADA/time-series queries:&lt;br&gt;Decompose → Text retrieval →&lt;br&gt;SQL query (TimescaleDB) → Compose&lt;br&gt;Preserves temporal structure" vertex="1">
+          <mxGeometry height="100" width="220" x="1000" y="2176" as="geometry" />
+        </mxCell>
+        <mxCell id="sql-to-timescale" edge="1" parent="1" source="sql-table-reasoning" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;strokeColor=#82b366;dashed=1;" target="rD-P-ZesTSa_RMuKaiLJ-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dual-output-annotation" parent="1" style="text;html=1;strokeColor=#82b366;fillColor=#d5e8d4;align=left;verticalAlign=top;whiteSpace=wrap;rounded=1;fontSize=9;dashed=1;" value="&lt;b&gt;Dual Output (Li et al. 2026):&lt;/b&gt;&lt;br&gt;Every processed element produces:&lt;br&gt;• Structured JSON (Pydantic) → PostgreSQL, Neo4j&lt;br&gt;• NL Narrative → Qdrant (vector embedding)&lt;br&gt;• Provenance metadata attached to both" vertex="1">
+          <mxGeometry height="90" width="230" x="4045" y="1095" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-layer-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=3;dashed=1;" value="" vertex="1">
+          <mxGeometry height="200" width="660" x="-235" y="2710" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-layer-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;" value="MCP SERVER LAYER&lt;br&gt;&lt;i&gt;(Li et al. 2026, Adewumi et al. 2025)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="35" width="640" x="-225" y="2715" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-rag" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;" value="RAG MCP Server&lt;br&gt;Query vectors + KG" vertex="1">
+          <mxGeometry height="40" width="120" x="-225" y="2760" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-ontology" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;" value="Ontology MCP&lt;br&gt;Validate entities" vertex="1">
+          <mxGeometry height="40" width="120" x="-95" y="2760" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-provenance" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;" value="Provenance MCP&lt;br&gt;Blockchain + tracker" vertex="1">
+          <mxGeometry height="40" width="120" x="35" y="2760" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-quality" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;" value="Quality MCP&lt;br&gt;Quality assessment" vertex="1">
+          <mxGeometry height="40" width="120" x="165" y="2760" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-security" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=9;" value="MCP Security Validator&lt;br&gt;Validate tool responses" vertex="1">
+          <mxGeometry height="40" width="130" x="295" y="2760" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-tools-note" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;fontStyle=2;" value="Standardized MCP protocol: agents access all data stores, ontology, provenance, and quality via uniform tool interface. Security validator prevents tool poisoning." vertex="1">
+          <mxGeometry height="50" width="640" x="-225" y="2810" as="geometry" />
+        </mxCell>
+        <mxCell id="cqrs-annotation" parent="1" style="text;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;align=left;verticalAlign=top;whiteSpace=wrap;rounded=1;fontSize=9;dashed=1;" value="&lt;b&gt;CQRS Pattern:&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#0000FF&quot;&gt;WRITE PATH (Ingestion):&lt;/span&gt;&lt;br&gt;→ Trust scoring → Polyglot routing → DBs&lt;br&gt;&lt;span style=&quot;color:#008000&quot;&gt;READ PATH (Queries):&lt;/span&gt;&lt;br&gt;→ GraphRAG Orchestrator → DBs" vertex="1">
+          <mxGeometry height="90" width="200" x="-350" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="adaptive-validation" parent="1" style="text;html=1;strokeColor=#d6b656;fillColor=#fff2cc;align=left;verticalAlign=top;whiteSpace=wrap;rounded=1;fontSize=9;dashed=1;" value="&lt;b&gt;Adaptive Validation:&lt;/b&gt;&lt;br&gt;• High trust (T&gt;0.8): Fast path, min validators&lt;br&gt;• Med trust (0.4&lt;T&lt;0.8): Standard validation&lt;br&gt;• Low trust (T&lt;0.4): Byzantine consensus, full audit" vertex="1">
+          <mxGeometry height="75" width="220" x="900" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="closed-loop-arrow" edge="1" parent="1" source="quality-gate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;strokeColor=#b85450;dashed=1;" target="quality-assess" value="Closed-Loop Calibration">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="360" />
+              <mxPoint x="250" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="agent-attribution-annotation" parent="1" style="text;html=1;strokeColor=#666666;fillColor=#f5f5f5;align=left;verticalAlign=top;whiteSpace=wrap;rounded=1;fontSize=9;fontStyle=2;dashed=1;" value="&lt;b&gt;Agent Attribution:&lt;/b&gt;&lt;br&gt;All agent actions logged immutably&lt;br&gt;to Blockchain (Hyperledger Fabric)&lt;br&gt;🔒 Enables post-hoc accountability" vertex="1">
+          <mxGeometry height="70" width="190" x="-750" y="2994" as="geometry" />
+        </mxCell>
+        <mxCell id="prediction-audit-annotation" parent="1" style="text;html=1;strokeColor=#666666;fillColor=#f5f5f5;align=left;verticalAlign=top;whiteSpace=wrap;rounded=1;fontSize=9;fontStyle=2;dashed=1;" value="&lt;b&gt;+ Prediction Auditability:&lt;/b&gt;&lt;br&gt;ML model outputs logged immutably&lt;br&gt;Enables post-hoc validation &amp;amp; accountability" vertex="1">
+          <mxGeometry height="55" width="200" x="1280" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="bias-evaluator" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="&lt;b&gt;Bias-Aware Evaluator&lt;/b&gt;&lt;br&gt;&lt;i&gt;(Zhou et al. 2026)&lt;/i&gt;&lt;br&gt;Randomized Fair Judge:&lt;br&gt;mitigates position bias in&lt;br&gt;multi-model quality comparison" vertex="1">
+          <mxGeometry height="85" width="200" x="-120" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="wind-anno-iec" parent="1" style="text;html=1;strokeColor=#B09500;fillColor=#e3c800;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;fontStyle=2;fontColor=#000000;" value="IEA Wind Task 43 Compliant" vertex="1">
+          <mxGeometry height="20" width="180" x="-1090" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="wind-anno-nrel" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;fontStyle=2;fontColor=#999999;" value="NREL Metadata Standards" vertex="1">
+          <mxGeometry height="20" width="160" x="120" y="-70" as="geometry" />
+        </mxCell>
+        <mxCell id="wind-anno-drift" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;fontStyle=2;fontColor=#999999;" value="Sensor Drift Detection → Trust Degradation Signal" vertex="1">
+          <mxGeometry height="20" width="260" x="640" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="wind-anno-passport" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=9;fontStyle=2;fontColor=#999999;" value="Digital Wind Turbine Passport (future)" vertex="1">
+          <mxGeometry height="20" width="210" x="1280" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="llm-query-pipeline-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=3;dashed=1;" value="" vertex="1">
+          <mxGeometry height="620" width="280" x="1800" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="llm-query-pipeline-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;" value="LLM QUERY TRANSLATION PIPELINE&lt;br&gt;&lt;i&gt;(de Curtò et al. 2025)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="40" width="260" x="1810" y="1410" as="geometry" />
+        </mxCell>
+        <mxCell id="nl-query-interface" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="NL Query Interface&lt;br&gt;&lt;i&gt;Natural language from users/agents&lt;/i&gt;" vertex="1">
+          <mxGeometry height="60" width="240" x="1820" y="1460" as="geometry" />
+        </mxCell>
+        <mxCell id="query-translation-llm" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="Query Translation (LLM)&lt;br&gt;&lt;i&gt;Schema + Ontology primed&lt;br&gt;→ Structured query plan&lt;/i&gt;" vertex="1">
+          <mxGeometry height="70" width="240" x="1820" y="1540" as="geometry" />
+        </mxCell>
+        <mxCell id="query-plan-validator" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" value="Query Plan Validator&lt;br&gt;&lt;i&gt;Validate against DB schemas&lt;/i&gt;" vertex="1">
+          <mxGeometry height="60" width="240" x="1820" y="1630" as="geometry" />
+        </mxCell>
+        <mxCell id="multi-db-executor" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="Multi-DB Query Executor&lt;br&gt;&lt;i&gt;Distribute to TimescaleDB/Neo4j/&lt;br&gt;Qdrant/OpenSearch&lt;/i&gt;" vertex="1">
+          <mxGeometry height="70" width="240" x="1820" y="1710" as="geometry" />
+        </mxCell>
+        <mxCell id="result-synthesis-llm" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="Result Synthesis (LLM)&lt;br&gt;&lt;i&gt;Aggregate multi-source results&lt;br&gt;→ Coherent response&lt;/i&gt;" vertex="1">
+          <mxGeometry height="70" width="240" x="1820" y="1800" as="geometry" />
+        </mxCell>
+        <mxCell id="llm-pipe-arrow1" edge="1" parent="1" source="nl-query-interface" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;strokeColor=#d6b656;" target="query-translation-llm" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="llm-pipe-arrow2" edge="1" parent="1" source="query-translation-llm" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;strokeColor=#82b366;" target="query-plan-validator" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="llm-pipe-arrow3" edge="1" parent="1" source="query-plan-validator" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;strokeColor=#d6b656;" target="multi-db-executor" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="llm-pipe-arrow4" edge="1" parent="1" source="multi-db-executor" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;strokeColor=#d6b656;" target="result-synthesis-llm" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="llm-priming-annotation" parent="1" style="text;html=1;strokeColor=#d6b656;fillColor=#fff2cc;align=left;verticalAlign=top;whiteSpace=wrap;rounded=1;fontSize=9;dashed=1;" value="&lt;b&gt;LLM Context Priming:&lt;/b&gt;&lt;br&gt;1. DB Schema (JSON)&lt;br&gt;2. Domain Ontology (OWL)&lt;br&gt;3. Trust Metadata&lt;br&gt;4. Competency Questions (CQ1-CQn)" vertex="1">
+          <mxGeometry height="90" width="200" x="2125" y="1530" as="geometry" />
+        </mxCell>
+        <mxCell id="priming-arrow" edge="1" parent="1" source="llm-priming-annotation" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1;strokeColor=#d6b656;dashed=1;" target="query-translation-llm" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="resilience-annotation" parent="1" style="text;html=1;strokeColor=#b85450;fillColor=#f8cecc;align=left;verticalAlign=top;whiteSpace=wrap;rounded=1;fontSize=9;dashed=1;" value="&lt;b&gt;Resilience Engineering:&lt;/b&gt;&lt;br&gt;• Exponential backoff for LLM APIs&lt;br&gt;• Adaptive retry + rate-limit detection&lt;br&gt;• Circuit breaker for degraded service&lt;br&gt;• Fallback: direct DB query if LLM unavailable" vertex="1">
+          <mxGeometry height="90" width="210" x="2120" y="1700" as="geometry" />
+        </mxCell>
+        <mxCell id="resilience-arrow" edge="1" parent="1" source="resilience-annotation" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1;strokeColor=#b85450;dashed=1;" target="multi-db-executor" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mediator-pattern-annotation" parent="1" style="text;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;align=left;verticalAlign=top;whiteSpace=wrap;rounded=1;fontSize=9;dashed=1;" value="&lt;b&gt;MediatorQueryExecutor Pattern&lt;/b&gt;&lt;br&gt;&lt;i&gt;(Pereira et al. 2025)&lt;/i&gt;&lt;br&gt;&lt;br&gt;• Unified API → Dynamic Proxy&lt;br&gt;• PriExecutor: TimescaleDB (SCADA)&lt;br&gt;• SecExecutor: Neo4j (Provenance)&lt;br&gt;• Cross-DB: @PolyglotJoin (UUID)&lt;br&gt;• VERITAS ext: Trust-weighted selection" vertex="1">
+          <mxGeometry height="140" width="220" x="1800" y="2100" as="geometry" />
+        </mxCell>
+        <mxCell id="cross-db-correlation" parent="1" style="text;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;align=left;verticalAlign=top;whiteSpace=wrap;rounded=1;fontSize=9;dashed=1;" value="&lt;b&gt;Cross-DB Correlation (@PolyglotJoin):&lt;/b&gt;&lt;br&gt;• TimescaleDB sensor.turbine_id → Neo4j turbine.uuid&lt;br&gt;• Qdrant embedding.source_id → OpenSearch doc.doc_id&lt;br&gt;• All UUIDs anchored in Blockchain provenance" vertex="1">
+          <mxGeometry height="80" width="260" x="1790" y="2215" as="geometry" />
+        </mxCell>
+        <mxCell id="cq-validation-annotation" parent="1" style="text;html=1;strokeColor=#B09500;fillColor=#e3c800;align=left;verticalAlign=top;whiteSpace=wrap;rounded=1;fontSize=9;fontStyle=2;dashed=1;fontColor=#000000;" value="&lt;b&gt;Ontology Validation (CQ Pattern):&lt;/b&gt;&lt;br&gt;&lt;i&gt;(Kaltenegger et al. 2025)&lt;/i&gt;&lt;br&gt;FR → Competency Questions → SPARQL → Validate&lt;br&gt;• CQ1: Sensor properties for turbine health?&lt;br&gt;• CQ2: Trust indicators per data source?&lt;br&gt;• CQ3: Provenance chain SCADA→analytics?" vertex="1">
+          <mxGeometry height="100" width="200" x="-1100" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="rD-P-ZesTSa_RMuKaiLJ-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Metadata&#xa;(Entry Point + UUID Linkage)" vertex="1">
+          <mxGeometry height="60" width="160" x="-580" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="art-rl-training-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="&lt;b&gt;ART Agent RL Training&lt;/b&gt;&lt;br&gt;&lt;i&gt;(OpenPipe/ART)&lt;/i&gt;&lt;br&gt;• GRPO for multi-step agents&lt;br&gt;• MCP•RL: Train MCP tool usage&lt;br&gt;• LangGraph integration&lt;br&gt;• AutoRL: Zero-data training&lt;br&gt;• RULER: Auto reward generation" vertex="1">
+          <mxGeometry height="120" width="220" x="1800" y="2280" as="geometry" />
+        </mxCell>
+        <mxCell id="agenshield-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" value="&lt;b&gt;AgenShield Security Sandbox&lt;/b&gt;&lt;br&gt;&lt;i&gt;(agen-co/agenshield)&lt;/i&gt;&lt;br&gt;6-layer defense-in-depth:&lt;br&gt;• Filesystem isolation&lt;br&gt;• Network sandboxing&lt;br&gt;• Process isolation&lt;br&gt;• Policy enforcement&lt;br&gt;→ MCP Security Validator" vertex="1">
+          <mxGeometry height="123" width="220" x="710" y="2720" as="geometry" />
+        </mxCell>
+        <mxCell id="agenshield-to-mcp" edge="1" parent="1" source="agenshield-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;strokeColor=#b85450;dashed=1;" target="mcp-security" value="Enforces">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="celeste-sdk-annotation" parent="1" style="text;html=1;strokeColor=#666666;fillColor=#f5f5f5;align=left;verticalAlign=top;whiteSpace=wrap;rounded=1;fontSize=9;dashed=1;fontColor=#333333;" value="&lt;b&gt;Celeste AI Unified SDK&lt;/b&gt;&lt;br&gt;&lt;i&gt;(withceleste/celeste-python)&lt;/i&gt;&lt;br&gt;• 15+ LLM providers, zero lock-in&lt;br&gt;• Type-safe multi-modal interface&lt;br&gt;• Text/Image/Audio/Video/Embeddings&lt;br&gt;• Switch providers in one line" vertex="1">
+          <mxGeometry height="100" width="200" x="1850" y="1910" as="geometry" />
+        </mxCell>
+        <mxCell id="WUi4ld8YNunr92XL-oAm-1" parent="1" style="text;html=1;strokeColor=#82b366;fillColor=#d5e8d4;align=left;verticalAlign=top;whiteSpace=wrap;rounded=1;fontSize=9;dashed=1;" value="&lt;b&gt;Chunking Strategies:&lt;/b&gt;&lt;br&gt;• Fixed-size with overlap (default)&lt;br&gt;• Summary-guided (PIC): Doc summary as&lt;br&gt;  pseudo-instruction guides chunk boundaries&lt;br&gt;• Semantic clustering (ClusterSemanticChunker)" vertex="1">
+          <mxGeometry height="85" width="220" x="4050" y="-350" as="geometry" />
+        </mxCell>
+        <mxCell id="WUi4ld8YNunr92XL-oAm-4" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="130" width="400" x="-850" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="WUi4ld8YNunr92XL-oAm-5" parent="WUi4ld8YNunr92XL-oAm-4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;dashed=1;" value="" vertex="1">
+          <mxGeometry height="130" width="400" as="geometry" />
+        </mxCell>
+        <mxCell id="WUi4ld8YNunr92XL-oAm-6" parent="WUi4ld8YNunr92XL-oAm-4" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=11;" value="AI GOVERNANCE SUB-LAYER&lt;br&gt;&lt;i&gt;(Ismail et al. 2025)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="30" width="380" x="10" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="WUi4ld8YNunr92XL-oAm-7" parent="WUi4ld8YNunr92XL-oAm-4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=9;" value="AI Policies" vertex="1">
+          <mxGeometry height="30" width="80" x="10" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="WUi4ld8YNunr92XL-oAm-8" parent="WUi4ld8YNunr92XL-oAm-4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=9;" value="Model Control" vertex="1">
+          <mxGeometry height="30" width="80" x="100" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="WUi4ld8YNunr92XL-oAm-9" parent="WUi4ld8YNunr92XL-oAm-4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=9;" value="AI Usage Control" vertex="1">
+          <mxGeometry height="30" width="100" x="10" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="WUi4ld8YNunr92XL-oAm-10" parent="WUi4ld8YNunr92XL-oAm-4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=9;" value="AI Leakage Testing" vertex="1">
+          <mxGeometry height="30" width="100" x="120" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="WUi4ld8YNunr92XL-oAm-11" parent="WUi4ld8YNunr92XL-oAm-4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=9;" value="AI Trusted Data" vertex="1">
+          <mxGeometry height="30" width="90" x="230" y="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
