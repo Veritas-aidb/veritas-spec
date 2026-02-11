@@ -26,7 +26,7 @@ VERITAS is an **ontology-aware, agentic AI-powered polyglot DataOps ecosystem** 
 
 ## Architecture
 
-![VERITAS Architecture](diagrams/veritas-architecture-v5.png)
+[**View Architecture Diagram (PDF)**](diagrams/veritas-architecture-v5.pdf)
 
 *Full interactive diagram available as [draw.io source](diagrams/veritas-architecture-v5.drawio)*
 
@@ -134,7 +134,7 @@ Validated against **1,598+ academic papers**:
 | Unified Provenance Tracking in Polyglot Persistence | SIGMOD 2027 | Q3 2026 |
 | GraphRAG for Industrial SCADA | IEEE Trans. Industrial Informatics | Q3 2026 |
 
-See [publication roadmap](docs/publication-roadmap.md) for the full 12-paper plan.
+Publication details available in the project documentation.
 
 ## Repository Structure
 
@@ -146,7 +146,7 @@ veritas-spec/
 ├── CODE_OF_CONDUCT.md                 # Contributor Covenant
 ├── diagrams/
 │   ├── veritas-architecture-v5.drawio # Source diagram (draw.io)
-│   └── veritas-architecture-v5.png    # High-resolution export
+│   └── veritas-architecture-v5.pdf    # Architecture diagram (PDF)
 ├── rfcs/
 │   └── 0001-architecture-overview.md  # Architecture RFC
 ├── adrs/
@@ -154,8 +154,7 @@ veritas-spec/
 └── docs/
     ├── design-principles.md           # Core design principles
     ├── medallion-architecture.md      # Extended medallion tiers
-    ├── tool-matrix.md                 # Complete tool integration matrix
-    └── publication-roadmap.md         # Academic publication plan
+    └── tool-matrix.md                 # Complete tool integration matrix
 ```
 
 ## Related Repositories
