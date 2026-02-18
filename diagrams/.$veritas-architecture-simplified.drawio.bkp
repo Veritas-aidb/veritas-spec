@@ -1,0 +1,196 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.6 Chrome/140.0.7339.249 Electron/38.8.0 Safari/537.36" version="29.3.6">
+  <diagram name="VERITAS-Simplified" id="simplified-overview">
+    <mxGraphModel dx="1940" dy="1203" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title-1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=28;" value="VERITAS — Turning Industrial Data To Trusted Knowledge and Single Source of Truth" vertex="1">
+          <mxGeometry height="50" width="1400" x="130" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle-1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=2;fontColor=#666666;" value="An open-source architecture for routing industrial data across specialized databases using trust scoring and domain knowledge" vertex="1">
+          <mxGeometry height="30" width="1200" x="200" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="sources-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;strokeWidth=3;fontSize=13;fontStyle=1;" value="Industrial Data Sources" vertex="1">
+          <mxGeometry height="40" width="920" x="340" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="src-scada" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" value="SCADA&lt;br&gt;Sensors" vertex="1">
+          <mxGeometry height="50" width="100" x="350" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="src-bim" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" value="BIM / IFC&lt;br&gt;3D Models" vertex="1">
+          <mxGeometry height="50" width="100" x="465" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="src-docs" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" value="Documents&lt;br&gt;PDFs, Reports" vertex="1">
+          <mxGeometry height="50" width="100" x="580" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="src-financial" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" value="Financial&lt;br&gt;Records" vertex="1">
+          <mxGeometry height="50" width="100" x="695" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="src-contracts" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" value="Contracts&lt;br&gt;&amp;amp; Legal" vertex="1">
+          <mxGeometry height="50" width="100" x="810" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="src-weather" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" value="Weather&lt;br&gt;Data" vertex="1">
+          <mxGeometry height="50" width="100" x="925" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="src-gis" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" value="GIS / Spatial&lt;br&gt;Data" vertex="1">
+          <mxGeometry height="50" width="100" x="1040" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-src-sec" edge="1" parent="1" source="sources-box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;strokeColor=#A50040;" target="security-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="security-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d6b656;strokeWidth=3;fontSize=14;fontStyle=1;" value="🛡️ Cybersecurity Screening&lt;br&gt;&lt;span style=&quot;font-size:11px;font-weight:normal;&quot;&gt;AI-powered anomaly detection protects against false data injection attacks&lt;/span&gt;" vertex="1">
+          <mxGeometry height="55" width="920" x="340" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-sec-lake" edge="1" parent="1" source="security-box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;strokeColor=#d6b656;" target="datalake-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="datalake-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=3;fontSize=14;fontStyle=1;" value="📦 Data Lake (Bronze Tier) — Raw, Immutable Storage&lt;br&gt;&lt;span style=&quot;font-size:11px;font-weight:normal;&quot;&gt;All data lands here first. Nothing is lost. Always available for reprocessing.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="55" width="920" x="340" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-lake-quality" edge="1" parent="1" source="datalake-box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;strokeColor=#666666;" target="quality-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="quality-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=4;fontSize=13;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="120" width="920" x="340" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="quality-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=15;" value="🔍 AI-Powered Quality Assessment &amp;amp; Document Processing" vertex="1">
+          <mxGeometry height="25" width="900" x="350" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="q-assess" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;align=center;" value="&lt;b&gt;Quality Check&lt;/b&gt;&lt;br&gt;Schema validation&lt;br&gt;Anomaly detection" vertex="1">
+          <mxGeometry height="60" width="140" x="365" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="q-curate" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;align=center;" value="&lt;b&gt;Data Curation&lt;/b&gt;&lt;br&gt;Standardization&lt;br&gt;Enrichment" vertex="1">
+          <mxGeometry height="60" width="140" x="525" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="q-trust" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;align=center;strokeWidth=3;" value="&lt;b&gt;Trust Scoring&lt;/b&gt;&lt;br&gt;Confidence bounds&lt;br&gt;Score: 0.85 ± 0.12" vertex="1">
+          <mxGeometry height="60" width="140" x="685" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="q-docproc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;align=center;" value="&lt;b&gt;Document Processing&lt;/b&gt;&lt;br&gt;OCR, Table Extraction&lt;br&gt;Relationship Discovery" vertex="1">
+          <mxGeometry height="40" width="150" x="845" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="q-gate" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;align=center;fontStyle=1;" value="&lt;b&gt;Quality Gate&lt;/b&gt;&lt;br&gt;High → Route&lt;br&gt;Low → Review" vertex="1">
+          <mxGeometry height="60" width="120" x="1015" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="qa1" edge="1" parent="1" source="q-assess" style="rounded=0;html=1;strokeWidth=2;strokeColor=#d6b656;" target="q-curate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qa2" edge="1" parent="1" source="q-curate" style="rounded=0;html=1;strokeWidth=2;strokeColor=#d6b656;" target="q-trust">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qa3" edge="1" parent="1" source="q-trust" style="rounded=0;html=1;strokeWidth=2;strokeColor=#d6b656;" target="q-gate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-quality-routing" edge="1" parent="1" source="quality-box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=4;strokeColor=#d79b00;" target="routing-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="routing-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff4e6;strokeColor=#d79b00;strokeWidth=5;fontSize=14;fontStyle=1;" value="⚡ Intelligent Routing Engine&lt;br&gt;&lt;span style=&quot;font-size:11px;font-weight:normal;&quot;&gt;Ontology-driven routing sends each data type to the right database based on trust score and domain knowledge&lt;/span&gt;" vertex="1">
+          <mxGeometry height="55" width="920" x="340" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-r-pg" edge="1" parent="1" source="routing-box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;strokeColor=#d79b00;" target="db-postgres">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-r-neo" edge="1" parent="1" source="routing-box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;strokeColor=#d79b00;" target="db-neo4j">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-r-qdrant" edge="1" parent="1" source="routing-box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;strokeColor=#d79b00;" target="db-qdrant">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-r-os" edge="1" parent="1" source="routing-box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;strokeColor=#d79b00;" target="db-opensearch">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-r-ts" edge="1" parent="1" source="routing-box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;strokeColor=#d79b00;" target="db-timescale">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-r-redis" edge="1" parent="1" source="routing-box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;strokeColor=#d79b00;" target="db-redis">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-r-bc" edge="1" parent="1" source="routing-box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;strokeColor=#d79b00;" target="db-blockchain">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="db-postgres" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontSize=10;" value="&lt;b&gt;PostgreSQL&lt;/b&gt;&lt;br&gt;Relational&lt;br&gt;Metadata" vertex="1">
+          <mxGeometry height="60" width="115" x="215" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="db-neo4j" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;fontSize=10;" value="&lt;b&gt;Neo4j&lt;/b&gt;&lt;br&gt;Knowledge&lt;br&gt;Graph" vertex="1">
+          <mxGeometry height="60" width="115" x="345" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="db-qdrant" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=10;" value="&lt;b&gt;Qdrant&lt;/b&gt;&lt;br&gt;Vector&lt;br&gt;Embeddings" vertex="1">
+          <mxGeometry height="60" width="115" x="475" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="db-opensearch" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=10;" value="&lt;b&gt;OpenSearch&lt;/b&gt;&lt;br&gt;Full-Text&lt;br&gt;Search" vertex="1">
+          <mxGeometry height="60" width="115" x="605" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="db-timescale" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontSize=10;" value="&lt;b&gt;TimescaleDB&lt;/b&gt;&lt;br&gt;Time-Series&lt;br&gt;Sensor Data" vertex="1">
+          <mxGeometry height="60" width="115" x="735" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="db-redis" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;fontSize=10;" value="&lt;b&gt;Redis&lt;/b&gt;&lt;br&gt;Real-Time&lt;br&gt;Cache" vertex="1">
+          <mxGeometry height="60" width="115" x="865" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="db-blockchain" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=10;" value="&lt;b&gt;Blockchain&lt;/b&gt;&lt;br&gt;Immutable&lt;br&gt;Audit Trail" vertex="1">
+          <mxGeometry height="60" width="115" x="995" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="prov-label" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=3;fontSize=12;fontStyle=1;" value="🔗 Cross-Database Provenance Tracking — Every data entity tracked with a Global UUID across all 7 databases" vertex="1">
+          <mxGeometry height="35" width="895" x="215" y="735" as="geometry" />
+        </mxCell>
+        <mxCell id="graphrag-simple" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=4;fontSize=13;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="70" width="895" x="215" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="graphrag-title-s" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=14;" value="🧠 GraphRAG — Intelligent Retrieval for AI" vertex="1">
+          <mxGeometry height="25" width="875" x="225" y="803" as="geometry" />
+        </mxCell>
+        <mxCell id="graphrag-desc-s" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" value="Combines knowledge graph relationships + semantic similarity + keyword search = Grounded AI reasoning with domain awareness" vertex="1">
+          <mxGeometry height="30" width="875" x="225" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-neo-gr" edge="1" parent="1" source="db-neo4j" style="rounded=1;html=1;strokeWidth=2;strokeColor=#82b366;dashed=1;" target="graphrag-simple">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-qdrant-gr" edge="1" parent="1" source="db-qdrant" style="rounded=1;html=1;strokeWidth=2;strokeColor=#82b366;dashed=1;" target="graphrag-simple">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-os-gr" edge="1" parent="1" source="db-opensearch" style="rounded=1;html=1;strokeWidth=2;strokeColor=#82b366;dashed=1;" target="graphrag-simple">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-gr-agents" edge="1" parent="1" source="graphrag-simple" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;strokeColor=#82b366;" target="agents-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="agents-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=4;fontSize=13;fontStyle=1;" value="🤖 AI Agents — Trusted Answers from Trusted Data&lt;br&gt;&lt;span style=&quot;font-size:11px;font-weight:normal;&quot;&gt;Multi-agent systems with memory management, tool calling, and trace observability for debugging&lt;/span&gt;" vertex="1">
+          <mxGeometry height="55" width="895" x="215" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="medallion-title-s" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=13;" value="Extended Medallion Architecture" vertex="1">
+          <mxGeometry height="25" width="250" x="1180" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="bronze-s" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;fontSize=11;fontStyle=1;align=left;spacingLeft=10;" value="🟤 Bronze — Raw data (unvalidated)" vertex="1">
+          <mxGeometry height="30" width="280" x="1180" y="685" as="geometry" />
+        </mxCell>
+        <mxCell id="silver-s" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=11;fontStyle=1;align=left;spacingLeft=10;" value="🥈 Silver — Validated, quality-scored" vertex="1">
+          <mxGeometry height="30" width="280" x="1180" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="gold-s" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;fontSize=11;fontStyle=1;align=left;spacingLeft=10;" value="🥇 Gold — Analytics-ready, verified" vertex="1">
+          <mxGeometry height="30" width="280" x="1180" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="platinum-s" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=11;fontStyle=1;align=left;spacingLeft=10;" value="💎 Platinum — Blockchain-anchored, trusted" vertex="1">
+          <mxGeometry height="30" width="280" x="1180" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="medal-note" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;fontStyle=2;fontColor=#666666;" value="Automatic promotion &amp;amp; demotion&lt;br&gt;based on trust scores" vertex="1">
+          <mxGeometry height="30" width="280" x="1180" y="825" as="geometry" />
+        </mxCell>
+        <mxCell id="ont-box-s" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=3;fontSize=11;dashed=1;" value="&lt;b style=&quot;font-size:12px;&quot;&gt;Domain Ontology&lt;/b&gt;&lt;br&gt;&lt;br&gt;Wind Turbines&lt;br&gt;SCADA Systems&lt;br&gt;Maintenance Events&lt;br&gt;Weather Conditions&lt;br&gt;&lt;br&gt;&lt;i style=&quot;font-size:9px;&quot;&gt;Drives routing, validation,&lt;br&gt;and quality rules&lt;/i&gt;" vertex="1">
+          <mxGeometry height="170" width="150" x="115" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-ont-quality" edge="1" parent="1" source="ont-box-s" style="rounded=1;html=1;strokeWidth=2;strokeColor=#9673a6;dashed=1;" target="quality-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-ont-routing" edge="1" parent="1" source="ont-box-s" style="rounded=1;html=1;strokeWidth=2;strokeColor=#9673a6;dashed=1;" target="routing-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="obs-box-s" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#006BA6;strokeWidth=3;fontSize=11;dashed=1;" value="&lt;b style=&quot;font-size:12px;&quot;&gt;Full Observability&lt;/b&gt;&lt;br&gt;&lt;br&gt;Metrics&lt;br&gt;Logs&lt;br&gt;Traces&lt;br&gt;Alerts&lt;br&gt;&lt;br&gt;&lt;i style=&quot;font-size:9px;&quot;&gt;Every decision is&lt;br&gt;traceable and debuggable&lt;/i&gt;" vertex="1">
+          <mxGeometry height="170" width="150" x="50" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="footer-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#CCCCCC;strokeWidth=1;fontSize=11;align=center;" value="&lt;b&gt;7&lt;/b&gt; Specialized Databases &amp;nbsp;|&amp;nbsp; &lt;b&gt;8&lt;/b&gt; Novel Contributions &amp;nbsp;|&amp;nbsp; &lt;b&gt;1,598+&lt;/b&gt; Papers Reviewed &amp;nbsp;|&amp;nbsp; &lt;b&gt;4&lt;/b&gt; Medallion Tiers &amp;nbsp;|&amp;nbsp; &lt;b&gt;50+&lt;/b&gt; Open-Source Tools &amp;nbsp;|&amp;nbsp; &lt;b&gt;100%&lt;/b&gt; Open Source" vertex="1">
+          <mxGeometry height="25" width="895" x="215" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="footer-link" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=5;fontColor=#0066CC;" value="github.com/Veritas-aidb" vertex="1">
+          <mxGeometry height="30" width="600" x="492.5" y="90" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

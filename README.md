@@ -15,7 +15,7 @@ Industrial systems — wind farms, smart buildings, manufacturing plants — gen
 
 ## The Solution
 
-VERITAS is an **ontology-aware, agentic AI-powered polyglot DataOps ecosystem** that:
+VERITAS is an **ontology-aware, agentic AI-powered, event-driven polyglot DataOps ecosystem** that:
 
 - **Routes data intelligently** across 7 specialized databases using trust scoring and domain ontologies
 - **Validates semantically** using OWL/RDF domain ontologies with competency question patterns
@@ -23,6 +23,11 @@ VERITAS is an **ontology-aware, agentic AI-powered polyglot DataOps ecosystem** 
 - **Assesses quality** with dual-uncertainty scoring (parametric + approximation uncertainty)
 - **Retrieves contextually** via GraphRAG orchestration (knowledge graph + vectors + full-text)
 - **Orchestrates agents** with memory management, trace observability, and multi-agent coordination
+- **Emits DataOps events** ⭐ **NEW** - 183 CloudEvents v1.0-compliant event types enabling ecosystem integration (dbt, Airflow, Great Expectations, MLflow, OpenLineage)
+
+### CD Foundation Integration
+
+**VERITAS serves as the reference implementation for CD Foundation DataOps Events initiative**, extending CDEvents from software delivery to data asset management. First comprehensive event-driven data operations framework with agent-specific events, MCP security monitoring, and cognitive surrender detection.
 
 ## Architecture
 
@@ -57,6 +62,9 @@ AGENTIC SLM DATA QUALITY & CURATION PIPELINE
 13-STEP DOCUMENT PROCESSING PIPELINE
   Type Detection -> Layout Analysis -> Multi-Engine OCR -> Table/Image
   -> Cross-Page Detection -> Relationship Extraction -> Dual Format Output
+    |
+DATAOPS EVENTS CONTROL PLANE ⭐ NEW
+  CloudEvents v1.0 | 183 Event Types | 8 Categories | CD Foundation Integration
     |
 KAFKA EVENT BUS
   Event-Driven Polyglot Orchestration | Topics | Consistency
@@ -164,8 +172,8 @@ veritas-spec/
 | [veritas-spec](https://github.com/Veritas-aidb/veritas-spec) | Architecture specs, RFCs, ADRs | Apache 2.0 |
 | [veritas-ontology](https://github.com/Veritas-aidb/veritas-ontology) | Wind energy domain ontology (OWL/RDF) | CC BY 4.0 |
 | [veritas-adapters](https://github.com/Veritas-aidb/veritas-adapters) | Database connectors and integration code | Apache 2.0 |
-| veritas-core | Core orchestrator, trust scoring, routing engine | Apache 2.0 |
-| veritas-examples | Tutorials, quickstart, Jupyter notebooks | MIT |
+| [veritas-core](https://github.com/Veritas-aidb/veritas-core) | Core orchestrator, trust scoring, routing engine | Apache 2.0 |
+| [veritas-examples](https://github.com/Veritas-aidb/veritas-examples) | Tutorials, quickstart, Jupyter notebooks | MIT |
 
 ## Acknowledgments
 
